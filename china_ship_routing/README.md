@@ -5,7 +5,8 @@ Integrated Nautical GIS & Routeing Database encompassing:
 1. **Liaoning Coastal Waters Ship Routeing System** (`附件9：辽宁沿海船舶定线制.pdf`)
 2. **China Coastal Main Public Routes (Guide on Coastal Public Routes)** (`Huatai Circular [2026] 02` / China MSA Announcement No. 2 [2026])
 3. **Zhejiang Coastal Waters Navigation Warning Zones** (`IMG_20261008_141758.jpg` - Yellow & Orange No-Sail Zones)
-4. **Interactive Multi-ECDIS Route Importer & Safety Comparison Suite** (RTZ, GPX, CSV, KML, TXT, JSON)
+4. **China Coastal Caution & High-Risk Zones** (38 Precautionary / High-Traffic Polygons & Circles from Qinhuangdao to Qinzhou Bay)
+5. **Interactive Multi-ECDIS Route Importer & Safety Comparison Suite** (RTZ, GPX, CSV, KML, TXT, JSON)
 
 - **Coordinate System:** CGCS2000 / WGS-84
 - **Default Language:** English (with 1-click toggle to Chinese `中 / EN`)

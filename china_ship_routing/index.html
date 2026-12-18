@@ -30,6 +30,7 @@
       --outer-color: #00b894;
       --inner-color: #0984e3;
       --warn-color: #d63031;
+      --caution-color: #f59e0b;
       --sidebar-width: 440px;
     }
 
@@ -136,7 +137,7 @@
     /* STATS SUMMARY BAR */
     .stats-bar {
       display: grid;
-      grid-template-columns: repeat(5, 1fr);
+      grid-template-columns: repeat(6, 1fr);
       background: var(--navy-900);
       border-top: 1px solid rgba(255,255,255,0.08);
       padding: 8px 10px;
@@ -354,6 +355,7 @@
     .tag-outer { background: var(--outer-color); }
     .tag-inner { background: var(--inner-color); }
     .tag-warn { background: var(--warn-color); }
+    .tag-caution { background: var(--caution-color); color: #070e17; }
 
     /* INSPECTOR DRAWER / PANEL */
     #detail-panel {
@@ -1228,6 +1230,10 @@
         <div class="stat-val" id="stat-warn" style="color: #ff7675;">2</div>
         <div class="stat-lbl" id="lbl-warn">Warning Zones</div>
       </div>
+      <div class="stat-item">
+        <div class="stat-val" id="stat-caution" style="color: #fbbf24;">38</div>
+        <div class="stat-lbl" id="lbl-caution">Caution</div>
+      </div>
     </div>
 
     <!-- SIDEBAR TABS -->
@@ -1266,8 +1272,9 @@
           <option value="national_outer">7. National Outer Public Routes (沿海外航路 - 10)</option>
           <option value="national_inner">8. National Inner Public Routes (沿海内航路 - 13)</option>
         </optgroup>
-        <optgroup label="⚠️ Navigation Warnings (航行警示区)">
-          <option value="warning_zones">9. Zhejiang/Zhoushan Warning Zones (警示区 - 2)</option>
+        <optgroup label="⚠️ Navigation Warnings & Caution Zones (航行警示区)">
+          <option value="warning_zones">9. Zhejiang/Zhoushan Warning Zones (禁航警示区 - 2)</option>
+          <option value="caution_zones">10. Coastal Caution & High-Risk Zones (沿海警示区 - 38)</option>
         </optgroup>
       </select>
 
@@ -1280,6 +1287,9 @@
         </span>
         <span class="layer-chip active" data-type="warning_zones">
           <span class="chip-dot" style="background: var(--warn-color);"></span><span class="chip-text">Warning Zones</span>
+        </span>
+        <span class="layer-chip active" data-type="caution_zones">
+          <span class="chip-dot" style="background: var(--caution-color);"></span><span class="chip-text">Caution Zones (38)</span>
         </span>
         <span class="layer-chip active" data-type="sep_zones">
           <span class="chip-dot" style="background: var(--sep-zone-color);"></span><span class="chip-text">Separation Zones</span>
@@ -1436,11 +1446,13 @@
       lblRoutes: "National Routes",
       lblPrec: "Precautionary",
       lblWarn: "Warning Zones",
+      lblCaution: "Caution",
       searchPlaceholder: "Search routes, schemes, waypoints (e.g. Tianjin, Yellow, 010°)...",
       allSections: "🌐 All Routing Systems & Public Routes",
       natOuter: "National Outer",
       natInner: "National Inner",
       warnZones: "Warning Zones",
+      cautionZones: "Caution Zones (38)",
       sepZones: "Separation Zones",
       sepLines: "Separation Lines",
       boundaries: "Boundaries",
@@ -1458,6 +1470,7 @@
       schemeTagOuter: "OUTER",
       schemeTagInner: "INNER",
       schemeTagWarn: "WARNING",
+      schemeTagCaution: "CAUTION",
       noResults: "No matching routes or schemes found",
       radius: "Radius",
       centerCoords: "Center Point",
@@ -1478,7 +1491,42 @@
       cardInnerTitle: "China National Inner Public Routes",
       cardInnerSub: "沿海南北大通道内航路 (13 Routes)",
       cardWarnTitle: "Navigation Warning / No-Sail Zones",
-      cardWarnSub: "浙江/舟山沿海水域航行警示区 (2 Zones)"
+      cardWarnSub: "浙江/舟山沿海水域航行警示区 (2 Zones)",
+      cardCautionTitle: "Coastal Caution & High-Risk Zones",
+      cardCautionSub: "全国沿海防碰撞高风险警示区 (38 Zones)",
+      tabRouting: "China Routing Systems",
+      tabCompare: "Route Compare",
+      compareBadgeNew: "NEW",
+      importBoxTitle: "Import Vessel Route to Compare",
+      importBoxSub: "Supports ECDIS RTZ, GPX, CSV, KML, TXT, JSON",
+      browseFile: "Browse File",
+      pasteText: "Paste Text",
+      demoRoute: "Demo Route",
+      emptyCompareTitle: "No Route Loaded for Comparison",
+      emptyCompareSub: "Import your vessel's passage plan (.rtz, .gpx, .csv) or load the demo route to inspect safety clearances against China Coastal Public Routes, TSS & Caution Zones.",
+      fitRoute: "Fit Route",
+      showHideRoute: "Toggle",
+      copyReport: "Report",
+      clearRoute: "Clear",
+      speedKts: "Speed (kts)",
+      transitTime: "Transit Time",
+      safetyAuditTitle: "Passage Safety & Compliance Audit",
+      statusCritical: "CRITICAL: NO-SAIL ZONE PENETRATION DETECTED",
+      statusCaution: "CAUTION: TSS / CAUTION ZONE ADVISORY",
+      statusCompliant: "COMPLIANT WITH CHINA ROUTEING SYSTEM",
+      publicRouteAlignment: "Public Route Alignment",
+      primaryFairway: "Primary Fairway",
+      wptsTableTitle: "Waypoint & Leg Comparison Table",
+      colWpt: "WPT",
+      colCoords: "Coordinates",
+      colCourse: "Course",
+      colDist: "Dist",
+      colAccDist: "Total Dist",
+      colPublic: "Closest Public Route / TSS",
+      colStatus: "Status",
+      copiedReport: "Comparison Report Copied!",
+      fileReadError: "Error reading route file. Please check format.",
+      quickCompareBtn: "Compare Route"
     },
     zh: {
       title: "⚓ 中国沿海船舶定线制",
@@ -1489,11 +1537,13 @@
       lblRoutes: "公共航路",
       lblPrec: "警戒区",
       lblWarn: "航行警示区",
+      lblCaution: "高风险区",
       searchPlaceholder: "搜索航路、分道通航、警示区 (例: 天津, 警戒区, 010°)...",
       allSections: "🌐 全网定线制与公共航路",
       natOuter: "沿海外航路",
       natInner: "沿海内航路",
       warnZones: "航行警示区",
+      cautionZones: "高风险警示区 (38)",
       sepZones: "分隔带",
       sepLines: "分隔线",
       boundaries: "边界线",
@@ -1511,6 +1561,7 @@
       schemeTagOuter: "外航路",
       schemeTagInner: "内航路",
       schemeTagWarn: "警示区",
+      schemeTagCaution: "警戒",
       noResults: "没有找到匹配的定线制方案或航路",
       radius: "半径",
       centerCoords: "圆心坐标",
@@ -1531,7 +1582,42 @@
       cardInnerTitle: "全国沿海南北大通道内航路",
       cardInnerSub: "China National Inner Public Routes (13 条)",
       cardWarnTitle: "航行警示通告 / 禁止驶入区域",
-      cardWarnSub: "浙江/舟山水域黄色/橙色警示区 (2 处)"
+      cardWarnSub: "浙江/舟山水域黄色/橙色警示区 (2 处)",
+      cardCautionTitle: "沿海防碰撞高风险警示区",
+      cardCautionSub: "China Coastal Caution & High-Risk Zones (38 处)",
+      tabRouting: "中国定线制",
+      tabCompare: "航线比对",
+      compareBadgeNew: "新功能",
+      importBoxTitle: "导入船舶航线进行比对",
+      importBoxSub: "支持 ECDIS RTZ, GPX, CSV, KML, TXT, JSON 等格式",
+      browseFile: "选择文件",
+      pasteText: "粘贴经纬度",
+      demoRoute: "演示航线",
+      emptyCompareTitle: "暂未导入比对航线",
+      emptyCompareSub: "导入航次计划 (.rtz, .gpx, .csv) 或加载演示航线，自动检测与中国沿海公共航路、分道通航制及高风险警示区的安全间距与合规性。",
+      fitRoute: "居中航线",
+      showHideRoute: "显示/隐藏",
+      copyReport: "复制报告",
+      clearRoute: "清空",
+      speedKts: "航速 (节)",
+      transitTime: "预估航时",
+      safetyAuditTitle: "航线安全与合规性审查",
+      statusCritical: "严重警告：航线穿越严禁驶入航行警告区",
+      statusCaution: "注意事项：航线途经分道通航分隔带或高风险警示区",
+      statusCompliant: "航线完全符合中国沿海定线制与公共航路规范",
+      publicRouteAlignment: "公共航路拟合与流向",
+      primaryFairway: "主要匹配航路",
+      wptsTableTitle: "航路点与航段逐段比对表",
+      colWpt: "转向点",
+      colCoords: "经纬度",
+      colCourse: "航向",
+      colDist: "航程",
+      colAccDist: "累计航程",
+      colPublic: "最近公共航路 / TSS",
+      colStatus: "状态",
+      copiedReport: "比对报告已复制到剪贴板！",
+      fileReadError: "读取航线文件出错，请检查格式是否正确。",
+      quickCompareBtn: "航线比对"
     }
   };
 
@@ -1598,6 +1684,7 @@
     national_outer: L.layerGroup().addTo(map),
     national_inner: L.layerGroup().addTo(map),
     warning_zones: L.layerGroup().addTo(map),
+    caution_zones: L.layerGroup().addTo(map),
     sep_zones: L.layerGroup().addTo(map),
     sep_lines: L.layerGroup().addTo(map),
     boundaries: L.layerGroup().addTo(map),
@@ -1621,6 +1708,7 @@
     "🚢 National Outer Routes": layerGroups.national_outer,
     "⛴️ National Inner Routes": layerGroups.national_inner,
     "⚠️ No-Sail Warning Zones": layerGroups.warning_zones,
+    "🔶 Coastal Caution Zones (38)": layerGroups.caution_zones,
     "🟪 Separation Zones": layerGroups.sep_zones,
     "🟣 Separation Lines": layerGroups.sep_lines,
     "🟦 Boundary Lines": layerGroups.boundaries,
@@ -1661,6 +1749,7 @@
     if (p.feature_type === 'national_outer_route') { badgeClass = 'tag-outer'; }
     else if (p.feature_type === 'national_inner_route') { badgeClass = 'tag-inner'; }
     else if (p.feature_type === 'no_sail_warning_zone') { badgeClass = 'tag-warn'; }
+    else if (p.feature_type === 'coastal_caution_zone') { badgeClass = 'tag-caution'; }
     else if (p.feature_type === 'tss_separation_zone') { badgeClass = 'tag-tss'; }
     else if (p.feature_type === 'tss_separation_line') { badgeClass = 'tag-tss'; }
     else if (p.feature_type === 'tss_boundary') { badgeClass = 'tag-tss'; }
@@ -1687,6 +1776,13 @@
       alertHtml = `
         <div class="warning-alert-box">
           ⚠️ <strong>${isEn ? 'WARNING: VESSELS CAN NOT SAIL INTO THIS ZONE' : '警告: 禁止任何船舶驶入该区域'}</strong>
+          <div style="font-weight: normal; margin-top: 3px;">${p.description || ''}</div>
+        </div>
+      `;
+    } else if (p.feature_type === 'coastal_caution_zone') {
+      alertHtml = `
+        <div class="warning-alert-box" style="background:#fef3c7; border-color:#f59e0b; color:#92400e;">
+          🔶 <strong>${isEn ? 'CAUTION: HIGH-RISK / DENSE FISHING TRAFFIC AREA' : '注意：商渔船交汇高风险警示区'}</strong>
           <div style="font-weight: normal; margin-top: 3px;">${p.description || ''}</div>
         </div>
       `;
@@ -1771,6 +1867,30 @@
           }
         });
         layer.addTo(layerGroups.warning_zones);
+      } else if (fType === 'coastal_caution_zone') {
+        layer = L.geoJSON(feat, {
+          style: {
+            color: p.stroke || '#d97706',
+            weight: 2.2,
+            opacity: 0.92,
+            fillColor: p.fill || '#fbbf24',
+            fillOpacity: p.fill_opacity || 0.22,
+            dashArray: '6, 4'
+          }
+        });
+        layer.addTo(layerGroups.caution_zones);
+        if (p.shape_type === 'circle' && p.center_lat && p.center_lng) {
+          const cMarker = L.circleMarker([p.center_lat, p.center_lng], {
+            radius: 4,
+            color: '#b45309',
+            fillColor: '#fbbf24',
+            fillOpacity: 0.95,
+            weight: 2
+          });
+          cMarker.bindPopup(() => createPopupHtml(feat), { maxWidth: 390 });
+          cMarker.on('click', () => showFeatureDetails(feat));
+          cMarker.addTo(layerGroups.caution_zones);
+        }
       } else if (fType === 'tss_separation_zone') {
         layer = L.geoJSON(feat, {
           style: {
@@ -2015,6 +2135,46 @@
       if (count > 0 || !searchQuery) listEl.appendChild(card);
     }
 
+    // C2. COASTAL CAUTION ZONES CARD (38 Zones)
+    if ((filterSection === 'all' || filterSection === 'caution_zones') && DATA.coastal_caution_zones && DATA.coastal_caution_zones.zones) {
+      const cautionZones = DATA.coastal_caution_zones.zones;
+      const card = document.createElement('div');
+      card.className = 'section-card';
+      card.innerHTML = `
+        <div class="section-card-header" style="background: #fffbeb; border-left: 4px solid var(--caution-color);">
+          <div>
+            <div class="sec-title-main" style="color: #b45309;">🔶 ${t.cardCautionTitle}</div>
+            <div class="sec-title-sub">${t.cardCautionSub}</div>
+          </div>
+          <span class="sec-badge-count" style="background: #f59e0b; color: #070e17;">${cautionZones.length}</span>
+        </div>
+        <div class="section-card-body"></div>
+      `;
+      const bodyEl = card.querySelector('.section-card-body');
+      let count = 0;
+      cautionZones.forEach(cz => {
+        const q = searchQuery.toLowerCase();
+        const nameMatch = (cz.name_en && cz.name_en.toLowerCase().includes(q)) || (cz.name_zh && cz.name_zh.includes(searchQuery)) || (cz.shape_type && cz.shape_type.includes(q));
+        if (searchQuery && !nameMatch) return;
+        count++;
+        const itemEl = document.createElement('div');
+        itemEl.className = 'scheme-item';
+        const rightLbl = cz.shape_type === 'circle' ? `R ${cz.radius_nm} NM` : `${cz.points.length} pts`;
+        itemEl.innerHTML = `
+          <div class="scheme-item-left">
+            <span class="scheme-tag tag-caution">${t.schemeTagCaution}</span>
+            <span>${isEn ? cz.name_en : cz.name_zh}</span>
+          </div>
+          <span style="font-size: 0.68rem; color: #b45309; font-weight: 700;">${rightLbl}</span>
+        `;
+        itemEl.addEventListener('click', () => {
+          highlightCautionZone(cz);
+        });
+        bodyEl.appendChild(itemEl);
+      });
+      if (count > 0 || !searchQuery) listEl.appendChild(card);
+    }
+
     // D. LIAONING TSS SECTIONS (1 to 6)
     if (DATA.sections) {
       DATA.sections.forEach(sec => {
@@ -2142,6 +2302,13 @@
       noticeBlock = `
         <div class="warning-alert-box">
           ⚠️ <strong>${isEn ? 'VESSELS CAN NOT SAIL INTO THIS AREA' : '禁止任何船舶驶入此水域'}</strong><br>
+          <span style="font-weight: normal;">${p.description || ''}</span>
+        </div>
+      `;
+    } else if (p.feature_type === 'coastal_caution_zone') {
+      noticeBlock = `
+        <div class="warning-alert-box" style="background:#fef3c7; border-color:#f59e0b; color:#92400e;">
+          🔶 <strong>${isEn ? 'COASTAL CAUTION / HIGH-RISK AREA' : '沿海防碰撞高风险警示区'}</strong><br>
           <span style="font-weight: normal;">${p.description || ''}</span>
         </div>
       `;
@@ -2297,6 +2464,64 @@
     if (typeof autoCloseMobileDrawer === 'function') autoCloseMobileDrawer();
   }
 
+  function highlightCautionZone(cz) {
+    const isEn = (currentLang === 'en');
+    const t = i18n[currentLang];
+    const detailTitle = document.getElementById('detail-title');
+    const detailContent = document.getElementById('detail-content');
+    const btnCopy = document.getElementById('btn-copy-coords');
+
+    const czName = isEn ? cz.name_en : cz.name_zh;
+    detailTitle.innerText = `${czName}`;
+    btnCopy.style.display = 'inline-block';
+
+    const pts = cz.points || [];
+    let ptsRows = pts.map((p) => `
+      <tr>
+        <td>${p.name}</td>
+        <td>${p.coordinates[0].toFixed(5)}°</td>
+        <td>${p.coordinates[1].toFixed(5)}°</td>
+        <td>${p.dms}</td>
+      </tr>
+    `).join('');
+
+    const shapeInfo = cz.shape_type === 'circle'
+      ? `<p style="margin-bottom: 6px; font-size:0.72rem;"><strong>${t.centerCoords}:</strong> ${cz.center.dms} | <strong>${t.radius}:</strong> ${cz.radius_nm} NM (${cz.radius_km} km)</p>`
+      : `<p style="margin-bottom: 6px; font-size:0.72rem;"><strong>${isEn ? 'Geometry' : '几何形状'}:</strong> Polygon (${pts.length} vertices)</p>`;
+
+    detailContent.innerHTML = `
+      <div style="margin-bottom: 6px;">
+        <strong style="color: #b45309;">🔶 ${czName}</strong>
+      </div>
+      <div class="warning-alert-box" style="background:#fef3c7; border-color:#f59e0b; color:#92400e;">
+        🔶 <strong>${isEn ? 'HEIGHTENED VIGILANCE ADVISORY' : '航行警戒注意通告'}</strong><br>
+        <span style="font-weight: normal;">${cz.description}</span>
+      </div>
+      ${shapeInfo}
+      <div style="margin-top: 8px;">
+        <strong style="font-size: 0.70rem; color: #475569;">${t.coordsSequence} (${pts.length}):</strong>
+        <table class="detail-table coords-table">
+          <tr><th>Point</th><th>Lng (E)</th><th>Lat (N)</th><th>DMS</th></tr>
+          ${ptsRows}
+        </table>
+      </div>
+    `;
+
+    btnCopy.onclick = () => {
+      const text = pts.map(p => `${p.name}: ${p.dms} (${p.coordinates[1].toFixed(6)}, ${p.coordinates[0].toFixed(6)})`).join('\n');
+      navigator.clipboard.writeText(text).then(() => {
+        btnCopy.innerText = t.copied;
+        setTimeout(() => { btnCopy.innerText = t.copyCoords; }, 2000);
+      });
+    };
+
+    if (cz.coordinates && cz.coordinates.length > 0) {
+      const latlngs = cz.coordinates.map(c => [c[1], c[0]]);
+      map.fitBounds(L.latLngBounds(latlngs), { padding: [80, 80], maxZoom: 11 });
+    }
+    if (typeof autoCloseMobileDrawer === 'function') autoCloseMobileDrawer();
+  }
+
   function highlightTss(sec, tss) {
     const isEn = (currentLang === 'en');
     const t = i18n[currentLang];
@@ -2411,13 +2636,15 @@
     document.getElementById('lbl-routes').innerText = t.lblRoutes;
     document.getElementById('lbl-prec').innerText = t.lblPrec;
     document.getElementById('lbl-warn').innerText = t.lblWarn;
+    const lblCaution = document.getElementById('lbl-caution');
+    if (lblCaution) lblCaution.innerText = t.lblCaution;
     document.getElementById('search-input').placeholder = t.searchPlaceholder;
     document.getElementById('detail-title').innerText = t.inspectorTitle;
     document.getElementById('btn-reset-view').innerText = t.fitAll;
     document.getElementById('btn-copy-coords').innerText = t.copyCoords;
 
     // Update chips text
-    const chipKeys = ['natOuter', 'natInner', 'warnZones', 'sepZones', 'sepLines', 'boundaries', 'precAreas', 'junctions', 'flowHeadings'];
+    const chipKeys = ['natOuter', 'natInner', 'warnZones', 'cautionZones', 'sepZones', 'sepLines', 'boundaries', 'precAreas', 'junctions', 'flowHeadings'];
     document.querySelectorAll('.layer-chip .chip-text').forEach((el, idx) => {
       if (chipKeys[idx]) el.innerText = t[chipKeys[idx]];
     });
@@ -2514,6 +2741,12 @@
       const pts = [];
       DATA.navigation_warning_zones.zones.forEach(z => z.points.forEach(p => pts.push([p.coordinates[1], p.coordinates[0]])));
       if (pts.length > 0) map.fitBounds(L.latLngBounds(pts), { padding: [80, 80] });
+    } else if (sectionSelect.value === 'caution_zones') {
+      const pts = [];
+      if (DATA.coastal_caution_zones && DATA.coastal_caution_zones.zones) {
+        DATA.coastal_caution_zones.zones.forEach(z => z.coordinates.forEach(c => pts.push([c[1], c[0]])));
+      }
+      if (pts.length > 0) map.fitBounds(L.latLngBounds(pts), { padding: [40, 40] });
     } else {
       const sec = DATA.sections.find(s => s.id.toString() === sectionSelect.value);
       if (sec) {
@@ -2813,7 +3046,7 @@
       statusTxt = t.statusCritical;
       cardAlertClass = 'critical';
       cardAlertTitle = `🚨 ${t.statusCritical}`;
-    } else if (a.hasTssViolation || a.hasPrecautionaryTransit) {
+    } else if (a.hasTssViolation || a.hasPrecautionaryTransit || a.hasCautionZoneTransit) {
       statusClass = 'stat-badge-orange';
       statusTxt = t.statusCaution;
       cardAlertClass = 'caution';
@@ -2848,6 +3081,9 @@
         } else if (legInfo.severity === 'CAUTION') {
           rowClass += ' row-caution';
           statusBadge = '<span class="stat-badge stat-badge-orange">CAUTION</span>';
+        } else if (legInfo.severity === 'ADVISORY') {
+          rowClass += ' row-caution';
+          statusBadge = '<span class="stat-badge stat-badge-orange">ADVISORY</span>';
         }
       }
 

@@ -120,8 +120,11 @@
     let hasNoSailViolation = false;
     let hasTssViolation = false;
     let hasPrecautionaryTransit = false;
+    let hasCautionZoneTransit = false;
+    const transitedCautionZones = new Set();
 
     const warnZones = (routingData.navigation_warning_zones && routingData.navigation_warning_zones.zones) || [];
+    const cautionZones = (routingData.coastal_caution_zones && routingData.coastal_caution_zones.zones) || [];
     const outerRoutes = (routingData.national_coastal_public_routes && routingData.national_coastal_public_routes.outer_public_routes) || [];
     const innerRoutes = (routingData.national_coastal_public_routes && routingData.national_coastal_public_routes.inner_public_routes) || [];
     const allPublicRoutes = [...outerRoutes, ...innerRoutes];
@@ -239,6 +242,37 @@
         });
       });
 
+      // Check 38 Coastal Caution Zones intersection (polygon or circle)
+      const legCautionNames = [];
+      cautionZones.forEach(cz => {
+        let hits = false;
+        if (cz.shape_type === 'circle' && cz.center && cz.center.coordinates) {
+          const dSeg = pointToSegmentDistanceNM(cz.center.lat, cz.center.lng, w1.lat, w1.lon, w2.lat, w2.lon);
+          if (dSeg <= (cz.radius_nm || 4.0)) hits = true;
+        } else if (cz.coordinates && cz.coordinates.length >= 3) {
+          if (legIntersectsPolygon(p1, p2, cz.coordinates)) hits = true;
+        }
+        if (hits) {
+          hasCautionZoneTransit = true;
+          transitedCautionZones.add(cz.id);
+          legCautionNames.push(cz.name_en);
+          if (legSeverity === 'SAFE') {
+            legSeverity = 'ADVISORY';
+            legNotice_en = `Transits Caution Zone: ${cz.name_en}`;
+            legNotice_zh = `途经防碰撞高风险警示区: ${cz.name_zh}`;
+          }
+          violations.push({
+            severity: 'ADVISORY',
+            title_en: `Leg ${i+1} (${w1.name} → ${w2.name}) transits Caution Zone: ${cz.name_en}`,
+            title_zh: `航段 ${i+1} (${w1.name} → ${w2.name}) 途经警示区: ${cz.name_zh}`,
+            desc_en: `High traffic convergence / fishing density zone. Maintain sharp lookout, radar/AIS plot, and continuous VHF Ch.16 watch.`,
+            desc_zh: `该区域为商渔船交汇高风险警示区，请加强了望、雷达/AIS标绘并保持VHF守听。`,
+            legIndex: i,
+            zoneId: cz.id
+          });
+        }
+      });
+
       // Find Closest China Coastal Public Route for this leg
       let bestMatchedRoute = null;
       let minDistanceToPublic = Infinity;
@@ -314,7 +348,9 @@
       hasNoSailViolation: hasNoSailViolation,
       hasTssViolation: hasTssViolation,
       hasPrecautionaryTransit: hasPrecautionaryTransit,
-      overallStatus: hasNoSailViolation ? 'CRITICAL' : (hasTssViolation ? 'CAUTION' : 'COMPLIANT'),
+      hasCautionZoneTransit: hasCautionZoneTransit,
+      cautionZoneCount: transitedCautionZones.size,
+      overallStatus: hasNoSailViolation ? 'CRITICAL' : (hasTssViolation ? 'CAUTION' : (hasCautionZoneTransit || hasPrecautionaryTransit ? 'ADVISORY' : 'COMPLIANT')),
       violations: violations,
       legAudits: legAudits,
       primaryMatchedRoute: primaryMatchedRoute

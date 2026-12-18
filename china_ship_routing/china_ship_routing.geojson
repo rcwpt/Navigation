@@ -1714,7 +1714,7 @@
         "center_lat": 38.9138444,
         "center_lng": 123.4029,
         "center_dms": "38°54′49.84″N, 123°24′10.44″E",
-        "radius_nm": 2.0,
+        "radius_nm": 2,
         "description": "2）2 号警戒区，为以 38°54′49.84″N，123°24′10.44″E 为圆心， 2 海里为半径的圆形水域。",
         "color": "#FF8C00",
         "section_name_en": "I. Ship’s Routeing System for the North of the Yellow Sea",
@@ -1736,7 +1736,7 @@
         "section_name_zh": "一、黄海北部船舶定线制",
         "feature_type": "precautionary_center",
         "feature_name": "2）2 号警戒区 (Center)",
-        "radius_nm": 2.0,
+        "radius_nm": 2,
         "dms": "38°54′49.84″N, 123°24′10.44″E",
         "section_name_en": "I. Ship’s Routeing System for the North of the Yellow Sea",
         "feature_type_en": "Precautionary Area Center",
@@ -5856,7 +5856,7 @@
         "center_lat": 38.6066667,
         "center_lng": 120.855,
         "center_dms": "38°36′24.00″N, 120°51′18.00″E",
-        "radius_nm": 5.0,
+        "radius_nm": 5,
         "description": "老铁山水道警戒区，为以 38°36′24.00″N，120°51′18.00″E 为圆心，5 海里为半径的圆形水域。",
         "color": "#FF8C00",
         "section_name_en": "VI. Ship’s Routeing System for the Laotieshan Channel",
@@ -5878,7 +5878,7 @@
         "section_name_zh": "六、老铁山水道船舶定线制",
         "feature_type": "precautionary_center",
         "feature_name": "老铁山水道警戒区 (Center)",
-        "radius_nm": 5.0,
+        "radius_nm": 5,
         "dms": "38°36′24.00″N, 120°51′18.00″E",
         "section_name_en": "VI. Ship’s Routeing System for the Laotieshan Channel",
         "feature_type_en": "Precautionary Area Center",
@@ -5895,7 +5895,7 @@
             38.8
           ],
           [
-            119.0,
+            119,
             38.7766667
           ],
           [
@@ -6003,11 +6003,11 @@
         "type": "LineString",
         "coordinates": [
           [
-            123.0,
+            123,
             37.1944444
           ],
           [
-            123.0,
+            123,
             30.7658333
           ]
         ]
@@ -6039,7 +6039,7 @@
             30.7333333
           ],
           [
-            123.0,
+            123,
             30.1666667
           ],
           [
@@ -6048,7 +6048,7 @@
           ],
           [
             121.2916667,
-            27.0
+            27
           ]
         ]
       },
@@ -6075,11 +6075,11 @@
         "type": "LineString",
         "coordinates": [
           [
-            123.0,
+            123,
             30.7658333
           ],
           [
-            123.0,
+            123,
             30.1666667
           ]
         ]
@@ -6108,7 +6108,7 @@
         "coordinates": [
           [
             121.2916667,
-            27.0
+            27
           ],
           [
             120.1425,
@@ -6384,7 +6384,7 @@
           ],
           [
             122.7055556,
-            33.0
+            33
           ]
         ]
       },
@@ -6412,7 +6412,7 @@
         "coordinates": [
           [
             122.7972222,
-            33.0
+            33
           ],
           [
             122.7972222,
@@ -6444,7 +6444,7 @@
         "coordinates": [
           [
             122.6333333,
-            33.0
+            33
           ],
           [
             122.5329444,
@@ -6548,7 +6548,7 @@
           ],
           [
             120.8933333,
-            27.0
+            27
           ]
         ]
       },
@@ -6612,7 +6612,7 @@
         "coordinates": [
           [
             120.8933333,
-            27.0
+            27
           ],
           [
             120.3986111,
@@ -6895,6 +6895,4174 @@
         "stroke": "#a04000",
         "fill": "#e67e22",
         "fill_opacity": 0.45
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              119.639,
+              39.6985
+            ],
+            [
+              119.6601667,
+              39.6688333
+            ],
+            [
+              119.8643333,
+              39.757
+            ],
+            [
+              119.8396667,
+              39.7866667
+            ],
+            [
+              119.639,
+              39.6985
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "feature_type": "coastal_caution_zone",
+        "feature_type_en": "Coastal Caution Zone",
+        "zone_id": "caution_01",
+        "zone_no": 1,
+        "shape_type": "polygon",
+        "feature_name_en": "1. Qinhuangdao Coast",
+        "feature_name": "1. 秦皇岛沿海",
+        "section_name_en": "China Coastal Caution & High-Risk Zones (38)",
+        "section_name_zh": "沿海商渔船防碰撞高风险警示区 (38处)",
+        "stroke": "#d97706",
+        "fill": "#fbbf24",
+        "fill_opacity": 0.22,
+        "description": "Coastal Caution Zone #1 (Qinhuangdao Coast / 秦皇岛沿海) — 4-point polygon. High traffic convergence / fishing density; exercise heightened caution and maintain sharp lookout."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              118.75,
+              38.7595
+            ],
+            [
+              119.1236667,
+              38.7295
+            ],
+            [
+              119.1361667,
+              38.8375
+            ],
+            [
+              118.768,
+              38.863
+            ],
+            [
+              118.75,
+              38.7595
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "feature_type": "coastal_caution_zone",
+        "feature_type_en": "Coastal Caution Zone",
+        "zone_id": "caution_02",
+        "zone_no": 2,
+        "shape_type": "polygon",
+        "feature_name_en": "2. Tangshan Coast",
+        "feature_name": "2. 唐山沿海",
+        "section_name_en": "China Coastal Caution & High-Risk Zones (38)",
+        "section_name_zh": "沿海商渔船防碰撞高风险警示区 (38处)",
+        "stroke": "#d97706",
+        "fill": "#fbbf24",
+        "fill_opacity": 0.22,
+        "description": "Coastal Caution Zone #2 (Tangshan Coast / 唐山沿海) — 4-point polygon. High traffic convergence / fishing density; exercise heightened caution and maintain sharp lookout."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              118.5003333,
+              38.5375
+            ],
+            [
+              118.5108333,
+              38.487
+            ],
+            [
+              118.1,
+              38.448
+            ],
+            [
+              118.1,
+              38.5946667
+            ],
+            [
+              118.1408333,
+              38.5946667
+            ],
+            [
+              118.1408333,
+              38.5063333
+            ],
+            [
+              118.5003333,
+              38.5375
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "feature_type": "coastal_caution_zone",
+        "feature_type_en": "Coastal Caution Zone",
+        "zone_id": "caution_03",
+        "zone_no": 3,
+        "shape_type": "polygon",
+        "feature_name_en": "3. Huanghua Coast",
+        "feature_name": "3. 黄骅沿海",
+        "section_name_en": "China Coastal Caution & High-Risk Zones (38)",
+        "section_name_zh": "沿海商渔船防碰撞高风险警示区 (38处)",
+        "stroke": "#d97706",
+        "fill": "#fbbf24",
+        "fill_opacity": 0.22,
+        "description": "Coastal Caution Zone #3 (Huanghua Coast / 黄骅沿海) — 6-point polygon. High traffic convergence / fishing density; exercise heightened caution and maintain sharp lookout."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              121.0106667,
+              39.257
+            ],
+            [
+              120.9508333,
+              38.946
+            ],
+            [
+              120.841,
+              38.956
+            ],
+            [
+              120.8736667,
+              39.2725
+            ],
+            [
+              121.0106667,
+              39.257
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "feature_type": "coastal_caution_zone",
+        "feature_type_en": "Coastal Caution Zone",
+        "zone_id": "caution_04",
+        "zone_no": 4,
+        "shape_type": "polygon",
+        "feature_name_en": "4. West of Muniu Island (Lushun)",
+        "feature_name": "4. 旅顺牡牛岛西",
+        "section_name_en": "China Coastal Caution & High-Risk Zones (38)",
+        "section_name_zh": "沿海商渔船防碰撞高风险警示区 (38处)",
+        "stroke": "#d97706",
+        "fill": "#fbbf24",
+        "fill_opacity": 0.22,
+        "description": "Coastal Caution Zone #4 (West of Muniu Island (Lushun) / 旅顺牡牛岛西) — 4-point polygon. High traffic convergence / fishing density; exercise heightened caution and maintain sharp lookout."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              121.896,
+              39.0433333
+            ],
+            [
+              121.9148902,
+              39.042611
+            ],
+            [
+              121.9335985,
+              39.0404511
+            ],
+            [
+              121.9519447,
+              39.0368744
+            ],
+            [
+              121.9697522,
+              39.0319152
+            ],
+            [
+              121.9868493,
+              39.0256215
+            ],
+            [
+              122.0030716,
+              39.0180537
+            ],
+            [
+              122.0182626,
+              39.0092849
+            ],
+            [
+              122.0322763,
+              38.9993993
+            ],
+            [
+              122.0449775,
+              38.9884923
+            ],
+            [
+              122.0562439,
+              38.9766688
+            ],
+            [
+              122.0659672,
+              38.9640428
+            ],
+            [
+              122.0740535,
+              38.9507358
+            ],
+            [
+              122.0804251,
+              38.936876
+            ],
+            [
+              122.0850206,
+              38.9225968
+            ],
+            [
+              122.0877957,
+              38.9080359
+            ],
+            [
+              122.0887237,
+              38.8933333
+            ],
+            [
+              122.0877957,
+              38.8786307
+            ],
+            [
+              122.0850206,
+              38.8640698
+            ],
+            [
+              122.0804251,
+              38.8497906
+            ],
+            [
+              122.0740535,
+              38.8359308
+            ],
+            [
+              122.0659672,
+              38.8226238
+            ],
+            [
+              122.0562439,
+              38.8099978
+            ],
+            [
+              122.0449775,
+              38.7981743
+            ],
+            [
+              122.0322763,
+              38.7872673
+            ],
+            [
+              122.0182626,
+              38.7773817
+            ],
+            [
+              122.0030716,
+              38.7686129
+            ],
+            [
+              121.9868493,
+              38.7610451
+            ],
+            [
+              121.9697522,
+              38.7547514
+            ],
+            [
+              121.9519447,
+              38.7497922
+            ],
+            [
+              121.9335985,
+              38.7462155
+            ],
+            [
+              121.9148902,
+              38.7440556
+            ],
+            [
+              121.896,
+              38.7433333
+            ],
+            [
+              121.8771098,
+              38.7440556
+            ],
+            [
+              121.8584015,
+              38.7462155
+            ],
+            [
+              121.8400553,
+              38.7497922
+            ],
+            [
+              121.8222478,
+              38.7547514
+            ],
+            [
+              121.8051507,
+              38.7610451
+            ],
+            [
+              121.7889284,
+              38.7686129
+            ],
+            [
+              121.7737374,
+              38.7773817
+            ],
+            [
+              121.7597237,
+              38.7872673
+            ],
+            [
+              121.7470225,
+              38.7981743
+            ],
+            [
+              121.7357561,
+              38.8099978
+            ],
+            [
+              121.7260328,
+              38.8226238
+            ],
+            [
+              121.7179465,
+              38.8359308
+            ],
+            [
+              121.7115749,
+              38.8497906
+            ],
+            [
+              121.7069794,
+              38.8640698
+            ],
+            [
+              121.7042043,
+              38.8786307
+            ],
+            [
+              121.7032763,
+              38.8933333
+            ],
+            [
+              121.7042043,
+              38.9080359
+            ],
+            [
+              121.7069794,
+              38.9225968
+            ],
+            [
+              121.7115749,
+              38.936876
+            ],
+            [
+              121.7179465,
+              38.9507358
+            ],
+            [
+              121.7260328,
+              38.9640428
+            ],
+            [
+              121.7357561,
+              38.9766688
+            ],
+            [
+              121.7470225,
+              38.9884923
+            ],
+            [
+              121.7597237,
+              38.9993993
+            ],
+            [
+              121.7737374,
+              39.0092849
+            ],
+            [
+              121.7889284,
+              39.0180537
+            ],
+            [
+              121.8051507,
+              39.0256215
+            ],
+            [
+              121.8222478,
+              39.0319152
+            ],
+            [
+              121.8400553,
+              39.0368744
+            ],
+            [
+              121.8584015,
+              39.0404511
+            ],
+            [
+              121.8771098,
+              39.042611
+            ],
+            [
+              121.896,
+              39.0433333
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "feature_type": "coastal_caution_zone",
+        "feature_type_en": "Coastal Caution Zone",
+        "zone_id": "caution_05",
+        "zone_no": 5,
+        "shape_type": "circle",
+        "center_lat": 38.8933333,
+        "center_lng": 121.896,
+        "center_dms": "38°53.60′N, 121°53.76′E",
+        "radius_nm": 9,
+        "radius_km": 16.668,
+        "feature_name_en": "5. Around Sanshan Island",
+        "feature_name": "5. 三山岛周边",
+        "section_name_en": "China Coastal Caution & High-Risk Zones (38)",
+        "section_name_zh": "沿海商渔船防碰撞高风险警示区 (38处)",
+        "stroke": "#d97706",
+        "fill": "#fbbf24",
+        "fill_opacity": 0.22,
+        "description": "Coastal Caution Zone #5 (Around Sanshan Island / 三山岛周边) — Circular area centered at 38°53.60′N, 121°53.76′E with radius 9 NM (16.668 km). Exercise heightened caution and maintain sharp lookout."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              120.9208333,
+              38.706
+            ],
+            [
+              120.9344199,
+              38.7054784
+            ],
+            [
+              120.9478756,
+              38.7039184
+            ],
+            [
+              120.9610709,
+              38.7013352
+            ],
+            [
+              120.9738786,
+              38.6977536
+            ],
+            [
+              120.9861756,
+              38.6932082
+            ],
+            [
+              120.9978432,
+              38.6877426
+            ],
+            [
+              121.0087692,
+              38.6814095
+            ],
+            [
+              121.0188483,
+              38.6742699
+            ],
+            [
+              121.0279835,
+              38.6663926
+            ],
+            [
+              121.0360868,
+              38.6578535
+            ],
+            [
+              121.0430801,
+              38.6487347
+            ],
+            [
+              121.0488961,
+              38.6391241
+            ],
+            [
+              121.0534788,
+              38.6291142
+            ],
+            [
+              121.056784,
+              38.6188015
+            ],
+            [
+              121.05878,
+              38.6082852
+            ],
+            [
+              121.0594475,
+              38.5976667
+            ],
+            [
+              121.05878,
+              38.5870482
+            ],
+            [
+              121.056784,
+              38.5765319
+            ],
+            [
+              121.0534788,
+              38.5662192
+            ],
+            [
+              121.0488961,
+              38.5562093
+            ],
+            [
+              121.0430801,
+              38.5465987
+            ],
+            [
+              121.0360868,
+              38.5374799
+            ],
+            [
+              121.0279835,
+              38.5289408
+            ],
+            [
+              121.0188483,
+              38.5210635
+            ],
+            [
+              121.0087692,
+              38.5139239
+            ],
+            [
+              120.9978432,
+              38.5075908
+            ],
+            [
+              120.9861756,
+              38.5021252
+            ],
+            [
+              120.9738786,
+              38.4975798
+            ],
+            [
+              120.9610709,
+              38.4939982
+            ],
+            [
+              120.9478756,
+              38.491415
+            ],
+            [
+              120.9344199,
+              38.489855
+            ],
+            [
+              120.9208333,
+              38.4893334
+            ],
+            [
+              120.9072467,
+              38.489855
+            ],
+            [
+              120.893791,
+              38.491415
+            ],
+            [
+              120.8805957,
+              38.4939982
+            ],
+            [
+              120.867788,
+              38.4975798
+            ],
+            [
+              120.855491,
+              38.5021252
+            ],
+            [
+              120.8438234,
+              38.5075908
+            ],
+            [
+              120.8328974,
+              38.5139239
+            ],
+            [
+              120.8228183,
+              38.5210635
+            ],
+            [
+              120.8136831,
+              38.5289408
+            ],
+            [
+              120.8055798,
+              38.5374799
+            ],
+            [
+              120.7985865,
+              38.5465987
+            ],
+            [
+              120.7927705,
+              38.5562093
+            ],
+            [
+              120.7881878,
+              38.5662192
+            ],
+            [
+              120.7848826,
+              38.5765319
+            ],
+            [
+              120.7828866,
+              38.5870482
+            ],
+            [
+              120.7822191,
+              38.5976667
+            ],
+            [
+              120.7828866,
+              38.6082852
+            ],
+            [
+              120.7848826,
+              38.6188015
+            ],
+            [
+              120.7881878,
+              38.6291142
+            ],
+            [
+              120.7927705,
+              38.6391241
+            ],
+            [
+              120.7985865,
+              38.6487347
+            ],
+            [
+              120.8055798,
+              38.6578535
+            ],
+            [
+              120.8136831,
+              38.6663926
+            ],
+            [
+              120.8228183,
+              38.6742699
+            ],
+            [
+              120.8328974,
+              38.6814095
+            ],
+            [
+              120.8438234,
+              38.6877426
+            ],
+            [
+              120.855491,
+              38.6932082
+            ],
+            [
+              120.867788,
+              38.6977536
+            ],
+            [
+              120.8805957,
+              38.7013352
+            ],
+            [
+              120.893791,
+              38.7039184
+            ],
+            [
+              120.9072467,
+              38.7054784
+            ],
+            [
+              120.9208333,
+              38.706
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "feature_type": "coastal_caution_zone",
+        "feature_type_en": "Coastal Caution Zone",
+        "zone_id": "caution_06",
+        "zone_no": 6,
+        "shape_type": "circle",
+        "center_lat": 38.5976667,
+        "center_lng": 120.9208333,
+        "center_dms": "38°35.86′N, 120°55.25′E",
+        "radius_nm": 6.5,
+        "radius_km": 12.038,
+        "feature_name_en": "6. Laotieshan Channel, Bohai Strait (Circle)",
+        "feature_name": "6. 渤海海峡老铁山水道 (圆形区)",
+        "section_name_en": "China Coastal Caution & High-Risk Zones (38)",
+        "section_name_zh": "沿海商渔船防碰撞高风险警示区 (38处)",
+        "stroke": "#d97706",
+        "fill": "#fbbf24",
+        "fill_opacity": 0.22,
+        "description": "Coastal Caution Zone #6 (Laotieshan Channel, Bohai Strait (Circle) / 渤海海峡老铁山水道 (圆形区)) — Circular area centered at 38°35.86′N, 120°55.25′E with radius 6.5 NM (12.038 km). Exercise heightened caution and maintain sharp lookout."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              121.0166667,
+              38.4333333
+            ],
+            [
+              121.0666667,
+              38.5
+            ],
+            [
+              121.5,
+              38.45
+            ],
+            [
+              121.4083333,
+              38.275
+            ],
+            [
+              121.0166667,
+              38.4333333
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "feature_type": "coastal_caution_zone",
+        "feature_type_en": "Coastal Caution Zone",
+        "zone_id": "caution_07",
+        "zone_no": 7,
+        "shape_type": "polygon",
+        "feature_name_en": "7. Laotieshan Channel, Bohai Strait (Polygon)",
+        "feature_name": "7. 渤海海峡老铁山水道 (多边形区)",
+        "section_name_en": "China Coastal Caution & High-Risk Zones (38)",
+        "section_name_zh": "沿海商渔船防碰撞高风险警示区 (38处)",
+        "stroke": "#d97706",
+        "fill": "#fbbf24",
+        "fill_opacity": 0.22,
+        "description": "Coastal Caution Zone #7 (Laotieshan Channel, Bohai Strait (Polygon) / 渤海海峡老铁山水道 (多边形区)) — 4-point polygon. High traffic convergence / fishing density; exercise heightened caution and maintain sharp lookout."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              120.2666667,
+              38
+            ],
+            [
+              120.2666667,
+              38.1416667
+            ],
+            [
+              120.5166667,
+              38.1416667
+            ],
+            [
+              120.5166667,
+              38
+            ],
+            [
+              120.2666667,
+              38
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "feature_type": "coastal_caution_zone",
+        "feature_type_en": "Coastal Caution Zone",
+        "zone_id": "caution_08",
+        "zone_no": 8,
+        "shape_type": "polygon",
+        "feature_name_en": "8. North of Yellow Sea (West)",
+        "feature_name": "8. 黄海北部 (西区)",
+        "section_name_en": "China Coastal Caution & High-Risk Zones (38)",
+        "section_name_zh": "沿海商渔船防碰撞高风险警示区 (38处)",
+        "stroke": "#d97706",
+        "fill": "#fbbf24",
+        "fill_opacity": 0.22,
+        "description": "Coastal Caution Zone #8 (North of Yellow Sea (West) / 黄海北部 (西区)) — 4-point polygon. High traffic convergence / fishing density; exercise heightened caution and maintain sharp lookout."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              121.3686667,
+              37.9218333
+            ],
+            [
+              121.35,
+              37.8608333
+            ],
+            [
+              121.0491667,
+              37.9196667
+            ],
+            [
+              121.0705,
+              37.9816667
+            ],
+            [
+              121.3686667,
+              37.9218333
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "feature_type": "coastal_caution_zone",
+        "feature_type_en": "Coastal Caution Zone",
+        "zone_id": "caution_09",
+        "zone_no": 9,
+        "shape_type": "polygon",
+        "feature_name_en": "9. North of Yellow Sea (East)",
+        "feature_name": "9. 黄海北部 (东区)",
+        "section_name_en": "China Coastal Caution & High-Risk Zones (38)",
+        "section_name_zh": "沿海商渔船防碰撞高风险警示区 (38处)",
+        "stroke": "#d97706",
+        "fill": "#fbbf24",
+        "fill_opacity": 0.22,
+        "description": "Coastal Caution Zone #9 (North of Yellow Sea (East) / 黄海北部 (东区)) — 4-point polygon. High traffic convergence / fishing density; exercise heightened caution and maintain sharp lookout."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              122.2471667,
+              37.716
+            ],
+            [
+              122.2133333,
+              37.6286667
+            ],
+            [
+              121.909,
+              37.707
+            ],
+            [
+              121.9423333,
+              37.7943333
+            ],
+            [
+              122.2471667,
+              37.716
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "feature_type": "coastal_caution_zone",
+        "feature_type_en": "Coastal Caution Zone",
+        "zone_id": "caution_10",
+        "zone_no": 10,
+        "shape_type": "polygon",
+        "feature_name_en": "10. North of Weihai",
+        "feature_name": "10. 威海北部",
+        "section_name_en": "China Coastal Caution & High-Risk Zones (38)",
+        "section_name_zh": "沿海商渔船防碰撞高风险警示区 (38处)",
+        "stroke": "#d97706",
+        "fill": "#fbbf24",
+        "fill_opacity": 0.22,
+        "description": "Coastal Caution Zone #10 (North of Weihai / 威海北部) — 4-point polygon. High traffic convergence / fishing density; exercise heightened caution and maintain sharp lookout."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              122.6783333,
+              37.7901666
+            ],
+            [
+              122.6917504,
+              37.789645
+            ],
+            [
+              122.7050383,
+              37.788085
+            ],
+            [
+              122.718069,
+              37.7855018
+            ],
+            [
+              122.730717,
+              37.7819202
+            ],
+            [
+              122.7428605,
+              37.7773748
+            ],
+            [
+              122.7543826,
+              37.7719092
+            ],
+            [
+              122.7651724,
+              37.7655761
+            ],
+            [
+              122.7751258,
+              37.7584365
+            ],
+            [
+              122.784147,
+              37.7505592
+            ],
+            [
+              122.7921492,
+              37.7420201
+            ],
+            [
+              122.7990553,
+              37.7329013
+            ],
+            [
+              122.8047987,
+              37.7232907
+            ],
+            [
+              122.8093243,
+              37.7132808
+            ],
+            [
+              122.8125883,
+              37.7029681
+            ],
+            [
+              122.8145594,
+              37.6924518
+            ],
+            [
+              122.8152185,
+              37.6818333
+            ],
+            [
+              122.8145594,
+              37.6712148
+            ],
+            [
+              122.8125883,
+              37.6606985
+            ],
+            [
+              122.8093243,
+              37.6503858
+            ],
+            [
+              122.8047987,
+              37.6403759
+            ],
+            [
+              122.7990553,
+              37.6307653
+            ],
+            [
+              122.7921492,
+              37.6216465
+            ],
+            [
+              122.784147,
+              37.6131074
+            ],
+            [
+              122.7751258,
+              37.6052301
+            ],
+            [
+              122.7651724,
+              37.5980905
+            ],
+            [
+              122.7543826,
+              37.5917574
+            ],
+            [
+              122.7428605,
+              37.5862918
+            ],
+            [
+              122.730717,
+              37.5817464
+            ],
+            [
+              122.718069,
+              37.5781648
+            ],
+            [
+              122.7050383,
+              37.5755816
+            ],
+            [
+              122.6917504,
+              37.5740216
+            ],
+            [
+              122.6783333,
+              37.5735
+            ],
+            [
+              122.6649162,
+              37.5740216
+            ],
+            [
+              122.6516283,
+              37.5755816
+            ],
+            [
+              122.6385976,
+              37.5781648
+            ],
+            [
+              122.6259496,
+              37.5817464
+            ],
+            [
+              122.6138061,
+              37.5862918
+            ],
+            [
+              122.602284,
+              37.5917574
+            ],
+            [
+              122.5914942,
+              37.5980905
+            ],
+            [
+              122.5815408,
+              37.6052301
+            ],
+            [
+              122.5725196,
+              37.6131074
+            ],
+            [
+              122.5645174,
+              37.6216465
+            ],
+            [
+              122.5576113,
+              37.6307653
+            ],
+            [
+              122.5518679,
+              37.6403759
+            ],
+            [
+              122.5473423,
+              37.6503858
+            ],
+            [
+              122.5440783,
+              37.6606985
+            ],
+            [
+              122.5421072,
+              37.6712148
+            ],
+            [
+              122.5414481,
+              37.6818333
+            ],
+            [
+              122.5421072,
+              37.6924518
+            ],
+            [
+              122.5440783,
+              37.7029681
+            ],
+            [
+              122.5473423,
+              37.7132808
+            ],
+            [
+              122.5518679,
+              37.7232907
+            ],
+            [
+              122.5576113,
+              37.7329013
+            ],
+            [
+              122.5645174,
+              37.7420201
+            ],
+            [
+              122.5725196,
+              37.7505592
+            ],
+            [
+              122.5815408,
+              37.7584365
+            ],
+            [
+              122.5914942,
+              37.7655761
+            ],
+            [
+              122.602284,
+              37.7719092
+            ],
+            [
+              122.6138061,
+              37.7773748
+            ],
+            [
+              122.6259496,
+              37.7819202
+            ],
+            [
+              122.6385976,
+              37.7855018
+            ],
+            [
+              122.6516283,
+              37.788085
+            ],
+            [
+              122.6649162,
+              37.789645
+            ],
+            [
+              122.6783333,
+              37.7901666
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "feature_type": "coastal_caution_zone",
+        "feature_type_en": "Coastal Caution Zone",
+        "zone_id": "caution_11",
+        "zone_no": 11,
+        "shape_type": "circle",
+        "center_lat": 37.6818333,
+        "center_lng": 122.6783333,
+        "center_dms": "37°40.91′N, 122°40.70′E",
+        "radius_nm": 6.5,
+        "radius_km": 12.038,
+        "feature_name_en": "11. North of Chengshantou",
+        "feature_name": "11. 成山头北部",
+        "section_name_en": "China Coastal Caution & High-Risk Zones (38)",
+        "section_name_zh": "沿海商渔船防碰撞高风险警示区 (38处)",
+        "stroke": "#d97706",
+        "fill": "#fbbf24",
+        "fill_opacity": 0.22,
+        "description": "Coastal Caution Zone #11 (North of Chengshantou / 成山头北部) — Circular area centered at 37°40.91′N, 122°40.70′E with radius 6.5 NM (12.038 km). Exercise heightened caution and maintain sharp lookout."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              122.746,
+              36.5325
+            ],
+            [
+              122.746,
+              36.9771667
+            ],
+            [
+              122.8975,
+              36.9771667
+            ],
+            [
+              122.8975,
+              36.5325
+            ],
+            [
+              122.746,
+              36.5325
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "feature_type": "coastal_caution_zone",
+        "feature_type_en": "Coastal Caution Zone",
+        "zone_id": "caution_12",
+        "zone_no": 12,
+        "shape_type": "polygon",
+        "feature_name_en": "12. Southeast of Shidao",
+        "feature_name": "12. 石岛东南",
+        "section_name_en": "China Coastal Caution & High-Risk Zones (38)",
+        "section_name_zh": "沿海商渔船防碰撞高风险警示区 (38处)",
+        "stroke": "#d97706",
+        "fill": "#fbbf24",
+        "fill_opacity": 0.22,
+        "description": "Coastal Caution Zone #12 (Southeast of Shidao / 石岛东南) — 4-point polygon. High traffic convergence / fishing density; exercise heightened caution and maintain sharp lookout."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              122.6308333,
+              36.785
+            ],
+            [
+              122.263,
+              36.4363333
+            ],
+            [
+              122.1013333,
+              36.6066667
+            ],
+            [
+              122.5748333,
+              36.8438333
+            ],
+            [
+              122.6308333,
+              36.785
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "feature_type": "coastal_caution_zone",
+        "feature_type_en": "Coastal Caution Zone",
+        "zone_id": "caution_13",
+        "zone_no": 13,
+        "shape_type": "polygon",
+        "feature_name_en": "13. South of Weihai",
+        "feature_name": "13. 威海南部",
+        "section_name_en": "China Coastal Caution & High-Risk Zones (38)",
+        "section_name_zh": "沿海商渔船防碰撞高风险警示区 (38处)",
+        "stroke": "#d97706",
+        "fill": "#fbbf24",
+        "fill_opacity": 0.22,
+        "description": "Coastal Caution Zone #13 (South of Weihai / 威海南部) — 4-point polygon. High traffic convergence / fishing density; exercise heightened caution and maintain sharp lookout."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              120.5906667,
+              33.9466667
+            ],
+            [
+              120.5995206,
+              33.9463056
+            ],
+            [
+              120.6082892,
+              33.9452256
+            ],
+            [
+              120.6168881,
+              33.9434372
+            ],
+            [
+              120.6252345,
+              33.9409577
+            ],
+            [
+              120.633248,
+              33.9378108
+            ],
+            [
+              120.6408514,
+              33.9340269
+            ],
+            [
+              120.6479715,
+              33.9296425
+            ],
+            [
+              120.6545397,
+              33.9246997
+            ],
+            [
+              120.6604928,
+              33.9192462
+            ],
+            [
+              120.6657734,
+              33.9133345
+            ],
+            [
+              120.6703307,
+              33.9070215
+            ],
+            [
+              120.6741208,
+              33.900368
+            ],
+            [
+              120.6771072,
+              33.8934381
+            ],
+            [
+              120.6792611,
+              33.8862985
+            ],
+            [
+              120.6805618,
+              33.879018
+            ],
+            [
+              120.6809968,
+              33.8716667
+            ],
+            [
+              120.6805618,
+              33.8643154
+            ],
+            [
+              120.6792611,
+              33.8570349
+            ],
+            [
+              120.6771072,
+              33.8498953
+            ],
+            [
+              120.6741208,
+              33.8429654
+            ],
+            [
+              120.6703307,
+              33.8363119
+            ],
+            [
+              120.6657734,
+              33.8299989
+            ],
+            [
+              120.6604928,
+              33.8240872
+            ],
+            [
+              120.6545397,
+              33.8186337
+            ],
+            [
+              120.6479715,
+              33.8136909
+            ],
+            [
+              120.6408514,
+              33.8093065
+            ],
+            [
+              120.633248,
+              33.8055226
+            ],
+            [
+              120.6252345,
+              33.8023757
+            ],
+            [
+              120.6168881,
+              33.7998962
+            ],
+            [
+              120.6082892,
+              33.7981078
+            ],
+            [
+              120.5995206,
+              33.7970278
+            ],
+            [
+              120.5906667,
+              33.7966667
+            ],
+            [
+              120.5818128,
+              33.7970278
+            ],
+            [
+              120.5730442,
+              33.7981078
+            ],
+            [
+              120.5644453,
+              33.7998962
+            ],
+            [
+              120.5560989,
+              33.8023757
+            ],
+            [
+              120.5480854,
+              33.8055226
+            ],
+            [
+              120.540482,
+              33.8093065
+            ],
+            [
+              120.5333619,
+              33.8136909
+            ],
+            [
+              120.5267937,
+              33.8186337
+            ],
+            [
+              120.5208406,
+              33.8240872
+            ],
+            [
+              120.51556,
+              33.8299989
+            ],
+            [
+              120.5110027,
+              33.8363119
+            ],
+            [
+              120.5072126,
+              33.8429654
+            ],
+            [
+              120.5042262,
+              33.8498953
+            ],
+            [
+              120.5020723,
+              33.8570349
+            ],
+            [
+              120.5007716,
+              33.8643154
+            ],
+            [
+              120.5003366,
+              33.8716667
+            ],
+            [
+              120.5007716,
+              33.879018
+            ],
+            [
+              120.5020723,
+              33.8862985
+            ],
+            [
+              120.5042262,
+              33.8934381
+            ],
+            [
+              120.5072126,
+              33.900368
+            ],
+            [
+              120.5110027,
+              33.9070215
+            ],
+            [
+              120.51556,
+              33.9133345
+            ],
+            [
+              120.5208406,
+              33.9192462
+            ],
+            [
+              120.5267937,
+              33.9246997
+            ],
+            [
+              120.5333619,
+              33.9296425
+            ],
+            [
+              120.540482,
+              33.9340269
+            ],
+            [
+              120.5480854,
+              33.9378108
+            ],
+            [
+              120.5560989,
+              33.9409577
+            ],
+            [
+              120.5644453,
+              33.9434372
+            ],
+            [
+              120.5730442,
+              33.9452256
+            ],
+            [
+              120.5818128,
+              33.9463056
+            ],
+            [
+              120.5906667,
+              33.9466667
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "feature_type": "coastal_caution_zone",
+        "feature_type_en": "Coastal Caution Zone",
+        "zone_id": "caution_14",
+        "zone_no": 14,
+        "shape_type": "circle",
+        "center_lat": 33.8716667,
+        "center_lng": 120.5906667,
+        "center_dms": "33°52.30′N, 120°35.44′E",
+        "radius_nm": 4.5,
+        "radius_km": 8.334,
+        "feature_name_en": "14. Sheyang River Estuary",
+        "feature_name": "14. 射阳河口",
+        "section_name_en": "China Coastal Caution & High-Risk Zones (38)",
+        "section_name_zh": "沿海商渔船防碰撞高风险警示区 (38处)",
+        "stroke": "#d97706",
+        "fill": "#fbbf24",
+        "fill_opacity": 0.22,
+        "description": "Coastal Caution Zone #14 (Sheyang River Estuary / 射阳河口) — Circular area centered at 33°52.30′N, 120°35.44′E with radius 4.5 NM (8.334 km). Exercise heightened caution and maintain sharp lookout."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              122.4315,
+              32.1235
+            ],
+            [
+              122.4315,
+              32.3901667
+            ],
+            [
+              122.6385,
+              32.3901667
+            ],
+            [
+              122.6385,
+              32.1235
+            ],
+            [
+              122.4315,
+              32.1235
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "feature_type": "coastal_caution_zone",
+        "feature_type_en": "Coastal Caution Zone",
+        "zone_id": "caution_15",
+        "zone_no": 15,
+        "shape_type": "polygon",
+        "feature_name_en": "15. Off Lusi Port",
+        "feature_name": "15. 吕四港外海",
+        "section_name_en": "China Coastal Caution & High-Risk Zones (38)",
+        "section_name_zh": "沿海商渔船防碰撞高风险警示区 (38处)",
+        "stroke": "#d97706",
+        "fill": "#fbbf24",
+        "fill_opacity": 0.22,
+        "description": "Coastal Caution Zone #15 (Off Lusi Port / 吕四港外海) — 4-point polygon. High traffic convergence / fishing density; exercise heightened caution and maintain sharp lookout."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              122.9916667,
+              32.2316667
+            ],
+            [
+              122.9201667,
+              32.2316667
+            ],
+            [
+              122.9201667,
+              31.6366667
+            ],
+            [
+              122.9916667,
+              31.6366667
+            ],
+            [
+              122.9916667,
+              32.2316667
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "feature_type": "coastal_caution_zone",
+        "feature_type_en": "Coastal Caution Zone",
+        "zone_id": "caution_16",
+        "zone_no": 16,
+        "shape_type": "polygon",
+        "feature_name_en": "16. North of Yangtze River Estuary",
+        "feature_name": "16. 长江口北部",
+        "section_name_en": "China Coastal Caution & High-Risk Zones (38)",
+        "section_name_zh": "沿海商渔船防碰撞高风险警示区 (38处)",
+        "stroke": "#d97706",
+        "fill": "#fbbf24",
+        "fill_opacity": 0.22,
+        "description": "Coastal Caution Zone #16 (North of Yangtze River Estuary / 长江口北部) — 4-point polygon. High traffic convergence / fishing density; exercise heightened caution and maintain sharp lookout."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              122.9751667,
+              30.5691667
+            ],
+            [
+              122.9751667,
+              30.81
+            ],
+            [
+              123.0311667,
+              30.81
+            ],
+            [
+              123.0311667,
+              30.5691667
+            ],
+            [
+              122.9751667,
+              30.5691667
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "feature_type": "coastal_caution_zone",
+        "feature_type_en": "Coastal Caution Zone",
+        "zone_id": "caution_17",
+        "zone_no": 17,
+        "shape_type": "polygon",
+        "feature_name_en": "17. West of Haijiao (Zhoushan)",
+        "feature_name": "17. 舟山海礁西侧",
+        "section_name_en": "China Coastal Caution & High-Risk Zones (38)",
+        "section_name_zh": "沿海商渔船防碰撞高风险警示区 (38处)",
+        "stroke": "#d97706",
+        "fill": "#fbbf24",
+        "fill_opacity": 0.22,
+        "description": "Coastal Caution Zone #17 (West of Haijiao (Zhoushan) / 舟山海礁西侧) — 4-point polygon. High traffic convergence / fishing density; exercise heightened caution and maintain sharp lookout."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              122.6633333,
+              29.9043333
+            ],
+            [
+              122.6166667,
+              29.9001667
+            ],
+            [
+              122.5815,
+              30.3473333
+            ],
+            [
+              122.628,
+              30.3515
+            ],
+            [
+              122.6633333,
+              29.9043333
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "feature_type": "coastal_caution_zone",
+        "feature_type_en": "Coastal Caution Zone",
+        "zone_id": "caution_18",
+        "zone_no": 18,
+        "shape_type": "polygon",
+        "feature_name_en": "18. Zhoushan (Polygon)",
+        "feature_name": "18. 舟山 (多边形区)",
+        "section_name_en": "China Coastal Caution & High-Risk Zones (38)",
+        "section_name_zh": "沿海商渔船防碰撞高风险警示区 (38处)",
+        "stroke": "#d97706",
+        "fill": "#fbbf24",
+        "fill_opacity": 0.22,
+        "description": "Coastal Caution Zone #18 (Zhoushan (Polygon) / 舟山 (多边形区)) — 4-point polygon. High traffic convergence / fishing density; exercise heightened caution and maintain sharp lookout."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              123.0061667,
+              30.2575
+            ],
+            [
+              123.016559,
+              30.2570586
+            ],
+            [
+              123.0268512,
+              30.2557386
+            ],
+            [
+              123.0369442,
+              30.2535528
+            ],
+            [
+              123.0467408,
+              30.2505223
+            ],
+            [
+              123.0561466,
+              30.2466761
+            ],
+            [
+              123.0650711,
+              30.2420513
+            ],
+            [
+              123.0734284,
+              30.2366926
+            ],
+            [
+              123.0811378,
+              30.2306514
+            ],
+            [
+              123.0881253,
+              30.223986
+            ],
+            [
+              123.0943234,
+              30.2167606
+            ],
+            [
+              123.0996725,
+              30.2090447
+            ],
+            [
+              123.1041212,
+              30.2009126
+            ],
+            [
+              123.1076265,
+              30.1924427
+            ],
+            [
+              123.1101546,
+              30.1837166
+            ],
+            [
+              123.1116813,
+              30.1748182
+            ],
+            [
+              123.1121919,
+              30.1658333
+            ],
+            [
+              123.1116813,
+              30.1568484
+            ],
+            [
+              123.1101546,
+              30.14795
+            ],
+            [
+              123.1076265,
+              30.1392239
+            ],
+            [
+              123.1041212,
+              30.130754
+            ],
+            [
+              123.0996725,
+              30.1226219
+            ],
+            [
+              123.0943234,
+              30.114906
+            ],
+            [
+              123.0881253,
+              30.1076806
+            ],
+            [
+              123.0811378,
+              30.1010152
+            ],
+            [
+              123.0734284,
+              30.094974
+            ],
+            [
+              123.0650711,
+              30.0896153
+            ],
+            [
+              123.0561466,
+              30.0849905
+            ],
+            [
+              123.0467408,
+              30.0811443
+            ],
+            [
+              123.0369442,
+              30.0781138
+            ],
+            [
+              123.0268512,
+              30.075928
+            ],
+            [
+              123.016559,
+              30.074608
+            ],
+            [
+              123.0061667,
+              30.0741666
+            ],
+            [
+              122.9957744,
+              30.074608
+            ],
+            [
+              122.9854822,
+              30.075928
+            ],
+            [
+              122.9753892,
+              30.0781138
+            ],
+            [
+              122.9655926,
+              30.0811443
+            ],
+            [
+              122.9561868,
+              30.0849905
+            ],
+            [
+              122.9472623,
+              30.0896153
+            ],
+            [
+              122.938905,
+              30.094974
+            ],
+            [
+              122.9311956,
+              30.1010152
+            ],
+            [
+              122.9242081,
+              30.1076806
+            ],
+            [
+              122.91801,
+              30.114906
+            ],
+            [
+              122.9126609,
+              30.1226219
+            ],
+            [
+              122.9082122,
+              30.130754
+            ],
+            [
+              122.9047069,
+              30.1392239
+            ],
+            [
+              122.9021788,
+              30.14795
+            ],
+            [
+              122.9006521,
+              30.1568484
+            ],
+            [
+              122.9001415,
+              30.1658333
+            ],
+            [
+              122.9006521,
+              30.1748182
+            ],
+            [
+              122.9021788,
+              30.1837166
+            ],
+            [
+              122.9047069,
+              30.1924427
+            ],
+            [
+              122.9082122,
+              30.2009126
+            ],
+            [
+              122.9126609,
+              30.2090447
+            ],
+            [
+              122.91801,
+              30.2167606
+            ],
+            [
+              122.9242081,
+              30.223986
+            ],
+            [
+              122.9311956,
+              30.2306514
+            ],
+            [
+              122.938905,
+              30.2366926
+            ],
+            [
+              122.9472623,
+              30.2420513
+            ],
+            [
+              122.9561868,
+              30.2466761
+            ],
+            [
+              122.9655926,
+              30.2505223
+            ],
+            [
+              122.9753892,
+              30.2535528
+            ],
+            [
+              122.9854822,
+              30.2557386
+            ],
+            [
+              122.9957744,
+              30.2570586
+            ],
+            [
+              123.0061667,
+              30.2575
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "feature_type": "coastal_caution_zone",
+        "feature_type_en": "Coastal Caution Zone",
+        "zone_id": "caution_19",
+        "zone_no": 19,
+        "shape_type": "circle",
+        "center_lat": 30.1658333,
+        "center_lng": 123.0061667,
+        "center_dms": "30°09.95′N, 123°00.37′E",
+        "radius_nm": 5.5,
+        "radius_km": 10.186,
+        "feature_name_en": "19. Zhoushan (Circle)",
+        "feature_name": "19. 舟山 (圆形区)",
+        "section_name_en": "China Coastal Caution & High-Risk Zones (38)",
+        "section_name_zh": "沿海商渔船防碰撞高风险警示区 (38处)",
+        "stroke": "#d97706",
+        "fill": "#fbbf24",
+        "fill_opacity": 0.22,
+        "description": "Coastal Caution Zone #19 (Zhoushan (Circle) / 舟山 (圆形区)) — Circular area centered at 30°09.95′N, 123°00.37′E with radius 5.5 NM (10.186 km). Exercise heightened caution and maintain sharp lookout."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              122.551,
+              29.4033333
+            ],
+            [
+              122.3356667,
+              29.065
+            ],
+            [
+              122.2516667,
+              29.1051667
+            ],
+            [
+              122.467,
+              29.4415
+            ],
+            [
+              122.551,
+              29.4033333
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "feature_type": "coastal_caution_zone",
+        "feature_type_en": "Coastal Caution Zone",
+        "zone_id": "caution_20",
+        "zone_no": 20,
+        "shape_type": "polygon",
+        "feature_name_en": "20. Xiangshan (Ningbo)",
+        "feature_name": "20. 宁波象山",
+        "section_name_en": "China Coastal Caution & High-Risk Zones (38)",
+        "section_name_zh": "沿海商渔船防碰撞高风险警示区 (38处)",
+        "stroke": "#d97706",
+        "fill": "#fbbf24",
+        "fill_opacity": 0.22,
+        "description": "Coastal Caution Zone #20 (Xiangshan (Ningbo) / 宁波象山) — 4-point polygon. High traffic convergence / fishing density; exercise heightened caution and maintain sharp lookout."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              121.7936667,
+              28.25
+            ],
+            [
+              121.6353333,
+              28.088
+            ],
+            [
+              121.5958333,
+              28.1183333
+            ],
+            [
+              121.7513333,
+              28.2828333
+            ],
+            [
+              121.7936667,
+              28.25
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "feature_type": "coastal_caution_zone",
+        "feature_type_en": "Coastal Caution Zone",
+        "zone_id": "caution_21",
+        "zone_no": 21,
+        "shape_type": "polygon",
+        "feature_name_en": "21. Wenling (Taizhou)",
+        "feature_name": "21. 台州温岭",
+        "section_name_en": "China Coastal Caution & High-Risk Zones (38)",
+        "section_name_zh": "沿海商渔船防碰撞高风险警示区 (38处)",
+        "stroke": "#d97706",
+        "fill": "#fbbf24",
+        "fill_opacity": 0.22,
+        "description": "Coastal Caution Zone #21 (Wenling (Taizhou) / 台州温岭) — 4-point polygon. High traffic convergence / fishing density; exercise heightened caution and maintain sharp lookout."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              121.3548333,
+              27.8018333
+            ],
+            [
+              121.2088333,
+              27.6805
+            ],
+            [
+              121.1756667,
+              27.7156667
+            ],
+            [
+              121.321,
+              27.8361667
+            ],
+            [
+              121.3548333,
+              27.8018333
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "feature_type": "coastal_caution_zone",
+        "feature_type_en": "Coastal Caution Zone",
+        "zone_id": "caution_22",
+        "zone_no": 22,
+        "shape_type": "polygon",
+        "feature_name_en": "22. Dongtou (Wenzhou)",
+        "feature_name": "22. 温州洞头",
+        "section_name_en": "China Coastal Caution & High-Risk Zones (38)",
+        "section_name_zh": "沿海商渔船防碰撞高风险警示区 (38处)",
+        "stroke": "#d97706",
+        "fill": "#fbbf24",
+        "fill_opacity": 0.22,
+        "description": "Coastal Caution Zone #22 (Dongtou (Wenzhou) / 温州洞头) — 4-point polygon. High traffic convergence / fishing density; exercise heightened caution and maintain sharp lookout."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              120.8568333,
+              27.5518333
+            ],
+            [
+              120.744,
+              27.42
+            ],
+            [
+              120.7126667,
+              27.4428333
+            ],
+            [
+              120.8248333,
+              27.5741667
+            ],
+            [
+              120.8568333,
+              27.5518333
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "feature_type": "coastal_caution_zone",
+        "feature_type_en": "Coastal Caution Zone",
+        "zone_id": "caution_23",
+        "zone_no": 23,
+        "shape_type": "polygon",
+        "feature_name_en": "23. Aojiang Estuary (Wenzhou)",
+        "feature_name": "23. 温州鳌江口",
+        "section_name_en": "China Coastal Caution & High-Risk Zones (38)",
+        "section_name_zh": "沿海商渔船防碰撞高风险警示区 (38处)",
+        "stroke": "#d97706",
+        "fill": "#fbbf24",
+        "fill_opacity": 0.22,
+        "description": "Coastal Caution Zone #23 (Aojiang Estuary (Wenzhou) / 温州鳌江口) — 4-point polygon. High traffic convergence / fishing density; exercise heightened caution and maintain sharp lookout."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              120.6616667,
+              26.2073333
+            ],
+            [
+              120.7801667,
+              26.1225
+            ],
+            [
+              120.6466667,
+              25.9435
+            ],
+            [
+              120.5281667,
+              26.027
+            ],
+            [
+              120.6616667,
+              26.2073333
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "feature_type": "coastal_caution_zone",
+        "feature_type_en": "Coastal Caution Zone",
+        "zone_id": "caution_24",
+        "zone_no": 24,
+        "shape_type": "polygon",
+        "feature_name_en": "24. Southeast of Dongyin Island",
+        "feature_name": "24. 东引岛东南",
+        "section_name_en": "China Coastal Caution & High-Risk Zones (38)",
+        "section_name_zh": "沿海商渔船防碰撞高风险警示区 (38处)",
+        "stroke": "#d97706",
+        "fill": "#fbbf24",
+        "fill_opacity": 0.22,
+        "description": "Coastal Caution Zone #24 (Southeast of Dongyin Island / 东引岛东南) — 4-point polygon. High traffic convergence / fishing density; exercise heightened caution and maintain sharp lookout."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              119.8783333,
+              25.2403333
+            ],
+            [
+              119.8298333,
+              25.268
+            ],
+            [
+              119.9811667,
+              25.465
+            ],
+            [
+              120.0296667,
+              25.4373333
+            ],
+            [
+              119.8783333,
+              25.2403333
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "feature_type": "coastal_caution_zone",
+        "feature_type_en": "Coastal Caution Zone",
+        "zone_id": "caution_25",
+        "zone_no": 25,
+        "shape_type": "polygon",
+        "feature_name_en": "25. East of Niushan Island",
+        "feature_name": "25. 牛山岛东",
+        "section_name_en": "China Coastal Caution & High-Risk Zones (38)",
+        "section_name_zh": "沿海商渔船防碰撞高风险警示区 (38处)",
+        "stroke": "#d97706",
+        "fill": "#fbbf24",
+        "fill_opacity": 0.22,
+        "description": "Coastal Caution Zone #25 (East of Niushan Island / 牛山岛东) — 4-point polygon. High traffic convergence / fishing density; exercise heightened caution and maintain sharp lookout."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              119.5405,
+              25.0446667
+            ],
+            [
+              119.5136667,
+              25.081
+            ],
+            [
+              119.7043333,
+              25.2095
+            ],
+            [
+              119.7306667,
+              25.1735
+            ],
+            [
+              119.5405,
+              25.0446667
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "feature_type": "coastal_caution_zone",
+        "feature_type_en": "Coastal Caution Zone",
+        "zone_id": "caution_26",
+        "zone_no": 26,
+        "shape_type": "polygon",
+        "feature_name_en": "26. Southeast of Nanri Island",
+        "feature_name": "26. 南日岛东南",
+        "section_name_en": "China Coastal Caution & High-Risk Zones (38)",
+        "section_name_zh": "沿海商渔船防碰撞高风险警示区 (38处)",
+        "stroke": "#d97706",
+        "fill": "#fbbf24",
+        "fill_opacity": 0.22,
+        "description": "Coastal Caution Zone #26 (Southeast of Nanri Island / 南日岛东南) — 4-point polygon. High traffic convergence / fishing density; exercise heightened caution and maintain sharp lookout."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              119.3848333,
+              24.8936667
+            ],
+            [
+              119.4266667,
+              24.838
+            ],
+            [
+              119.2781667,
+              24.7286667
+            ],
+            [
+              119.2353333,
+              24.7833333
+            ],
+            [
+              119.3848333,
+              24.8936667
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "feature_type": "coastal_caution_zone",
+        "feature_type_en": "Coastal Caution Zone",
+        "zone_id": "caution_27",
+        "zone_no": 27,
+        "shape_type": "polygon",
+        "feature_name_en": "27. Southwest of Wuqiu Island",
+        "feature_name": "27. 乌丘屿西南",
+        "section_name_en": "China Coastal Caution & High-Risk Zones (38)",
+        "section_name_zh": "沿海商渔船防碰撞高风险警示区 (38处)",
+        "stroke": "#d97706",
+        "fill": "#fbbf24",
+        "fill_opacity": 0.22,
+        "description": "Coastal Caution Zone #27 (Southwest of Wuqiu Island / 乌丘屿西南) — 4-point polygon. High traffic convergence / fishing density; exercise heightened caution and maintain sharp lookout."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              118.2406667,
+              24.0878333
+            ],
+            [
+              118.2126667,
+              24.1218333
+            ],
+            [
+              118.3833333,
+              24.2561667
+            ],
+            [
+              118.4125,
+              24.2216667
+            ],
+            [
+              118.2406667,
+              24.0878333
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "feature_type": "coastal_caution_zone",
+        "feature_type_en": "Coastal Caution Zone",
+        "zone_id": "caution_28",
+        "zone_no": 28,
+        "shape_type": "polygon",
+        "feature_name_en": "28. Xiamen Bay Entrance",
+        "feature_name": "28. 厦门湾口",
+        "section_name_en": "China Coastal Caution & High-Risk Zones (38)",
+        "section_name_zh": "沿海商渔船防碰撞高风险警示区 (38处)",
+        "stroke": "#d97706",
+        "fill": "#fbbf24",
+        "fill_opacity": 0.22,
+        "description": "Coastal Caution Zone #28 (Xiamen Bay Entrance / 厦门湾口) — 4-point polygon. High traffic convergence / fishing density; exercise heightened caution and maintain sharp lookout."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              117.7423333,
+              23.7221667
+            ],
+            [
+              117.7196667,
+              23.7483333
+            ],
+            [
+              117.9115,
+              23.8981667
+            ],
+            [
+              117.9345,
+              23.8718333
+            ],
+            [
+              117.7423333,
+              23.7221667
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "feature_type": "coastal_caution_zone",
+        "feature_type_en": "Coastal Caution Zone",
+        "zone_id": "caution_29",
+        "zone_no": 29,
+        "shape_type": "polygon",
+        "feature_name_en": "29. Futou Bay Entrance",
+        "feature_name": "29. 浮头湾口",
+        "section_name_en": "China Coastal Caution & High-Risk Zones (38)",
+        "section_name_zh": "沿海商渔船防碰撞高风险警示区 (38处)",
+        "stroke": "#d97706",
+        "fill": "#fbbf24",
+        "fill_opacity": 0.22,
+        "description": "Coastal Caution Zone #29 (Futou Bay Entrance / 浮头湾口) — 4-point polygon. High traffic convergence / fishing density; exercise heightened caution and maintain sharp lookout."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              116.902,
+              23.2026667
+            ],
+            [
+              116.7466667,
+              23.0725
+            ],
+            [
+              116.7038333,
+              23.1173333
+            ],
+            [
+              116.8593333,
+              23.248
+            ],
+            [
+              116.902,
+              23.2026667
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "feature_type": "coastal_caution_zone",
+        "feature_type_en": "Coastal Caution Zone",
+        "zone_id": "caution_30",
+        "zone_no": 30,
+        "shape_type": "polygon",
+        "feature_name_en": "30. South of Biaojiao",
+        "feature_name": "30. 表角以南",
+        "section_name_en": "China Coastal Caution & High-Risk Zones (38)",
+        "section_name_zh": "沿海商渔船防碰撞高风险警示区 (38处)",
+        "stroke": "#d97706",
+        "fill": "#fbbf24",
+        "fill_opacity": 0.22,
+        "description": "Coastal Caution Zone #30 (South of Biaojiao / 表角以南) — 4-point polygon. High traffic convergence / fishing density; exercise heightened caution and maintain sharp lookout."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              115.5305,
+              22.51
+            ],
+            [
+              115.2645,
+              22.4291667
+            ],
+            [
+              115.2225,
+              22.5545
+            ],
+            [
+              115.4906667,
+              22.6351667
+            ],
+            [
+              115.5305,
+              22.51
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "feature_type": "coastal_caution_zone",
+        "feature_type_en": "Coastal Caution Zone",
+        "zone_id": "caution_31",
+        "zone_no": 31,
+        "shape_type": "polygon",
+        "feature_name_en": "31. Southwest of Zhelangjiao",
+        "feature_name": "31. 遮浪角西南",
+        "section_name_en": "China Coastal Caution & High-Risk Zones (38)",
+        "section_name_zh": "沿海商渔船防碰撞高风险警示区 (38处)",
+        "stroke": "#d97706",
+        "fill": "#fbbf24",
+        "fill_opacity": 0.22,
+        "description": "Coastal Caution Zone #31 (Southwest of Zhelangjiao / 遮浪角西南) — 4-point polygon. High traffic convergence / fishing density; exercise heightened caution and maintain sharp lookout."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              114.2111667,
+              22.1735
+            ],
+            [
+              114.2182197,
+              22.1731789
+            ],
+            [
+              114.2252047,
+              22.172219
+            ],
+            [
+              114.2320546,
+              22.1706293
+            ],
+            [
+              114.2387033,
+              22.1684253
+            ],
+            [
+              114.2450868,
+              22.1656281
+            ],
+            [
+              114.2511437,
+              22.1622646
+            ],
+            [
+              114.2568155,
+              22.1583673
+            ],
+            [
+              114.2620477,
+              22.1539738
+            ],
+            [
+              114.2667899,
+              22.1491262
+            ],
+            [
+              114.2709965,
+              22.1438713
+            ],
+            [
+              114.2746268,
+              22.1382597
+            ],
+            [
+              114.277646,
+              22.1323455
+            ],
+            [
+              114.2800249,
+              22.1261856
+            ],
+            [
+              114.2817407,
+              22.1198393
+            ],
+            [
+              114.2827769,
+              22.1133678
+            ],
+            [
+              114.2831233,
+              22.1068333
+            ],
+            [
+              114.2827769,
+              22.1002988
+            ],
+            [
+              114.2817407,
+              22.0938273
+            ],
+            [
+              114.2800249,
+              22.087481
+            ],
+            [
+              114.277646,
+              22.0813211
+            ],
+            [
+              114.2746268,
+              22.0754069
+            ],
+            [
+              114.2709965,
+              22.0697953
+            ],
+            [
+              114.2667899,
+              22.0645404
+            ],
+            [
+              114.2620477,
+              22.0596928
+            ],
+            [
+              114.2568155,
+              22.0552993
+            ],
+            [
+              114.2511437,
+              22.051402
+            ],
+            [
+              114.2450868,
+              22.0480385
+            ],
+            [
+              114.2387033,
+              22.0452413
+            ],
+            [
+              114.2320546,
+              22.0430373
+            ],
+            [
+              114.2252047,
+              22.0414476
+            ],
+            [
+              114.2182197,
+              22.0404877
+            ],
+            [
+              114.2111667,
+              22.0401666
+            ],
+            [
+              114.2041137,
+              22.0404877
+            ],
+            [
+              114.1971287,
+              22.0414476
+            ],
+            [
+              114.1902788,
+              22.0430373
+            ],
+            [
+              114.1836301,
+              22.0452413
+            ],
+            [
+              114.1772466,
+              22.0480385
+            ],
+            [
+              114.1711897,
+              22.051402
+            ],
+            [
+              114.1655179,
+              22.0552993
+            ],
+            [
+              114.1602857,
+              22.0596928
+            ],
+            [
+              114.1555435,
+              22.0645404
+            ],
+            [
+              114.1513369,
+              22.0697953
+            ],
+            [
+              114.1477066,
+              22.0754069
+            ],
+            [
+              114.1446874,
+              22.0813211
+            ],
+            [
+              114.1423085,
+              22.087481
+            ],
+            [
+              114.1405927,
+              22.0938273
+            ],
+            [
+              114.1395565,
+              22.1002988
+            ],
+            [
+              114.1392101,
+              22.1068333
+            ],
+            [
+              114.1395565,
+              22.1133678
+            ],
+            [
+              114.1405927,
+              22.1198393
+            ],
+            [
+              114.1423085,
+              22.1261856
+            ],
+            [
+              114.1446874,
+              22.1323455
+            ],
+            [
+              114.1477066,
+              22.1382597
+            ],
+            [
+              114.1513369,
+              22.1438713
+            ],
+            [
+              114.1555435,
+              22.1491262
+            ],
+            [
+              114.1602857,
+              22.1539738
+            ],
+            [
+              114.1655179,
+              22.1583673
+            ],
+            [
+              114.1711897,
+              22.1622646
+            ],
+            [
+              114.1772466,
+              22.1656281
+            ],
+            [
+              114.1836301,
+              22.1684253
+            ],
+            [
+              114.1902788,
+              22.1706293
+            ],
+            [
+              114.1971287,
+              22.172219
+            ],
+            [
+              114.2041137,
+              22.1731789
+            ],
+            [
+              114.2111667,
+              22.1735
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "feature_type": "coastal_caution_zone",
+        "feature_type_en": "Coastal Caution Zone",
+        "zone_id": "caution_32",
+        "zone_no": 32,
+        "shape_type": "circle",
+        "center_lat": 22.1068333,
+        "center_lng": 114.2111667,
+        "center_dms": "22°06.41′N, 114°12.67′E",
+        "radius_nm": 4,
+        "radius_km": 7.408,
+        "feature_name_en": "32. Dangan",
+        "feature_name": "32. 担杆",
+        "section_name_en": "China Coastal Caution & High-Risk Zones (38)",
+        "section_name_zh": "沿海商渔船防碰撞高风险警示区 (38处)",
+        "stroke": "#d97706",
+        "fill": "#fbbf24",
+        "fill_opacity": 0.22,
+        "description": "Coastal Caution Zone #32 (Dangan / 担杆) — Circular area centered at 22°06.41′N, 114°12.67′E with radius 4 NM (7.408 km). Exercise heightened caution and maintain sharp lookout."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              113.8091667,
+              22.2028334
+            ],
+            [
+              113.8162212,
+              22.2025123
+            ],
+            [
+              113.8232077,
+              22.2015524
+            ],
+            [
+              113.830059,
+              22.1999627
+            ],
+            [
+              113.836709,
+              22.1977587
+            ],
+            [
+              113.8430939,
+              22.1949615
+            ],
+            [
+              113.849152,
+              22.191598
+            ],
+            [
+              113.854825,
+              22.1877007
+            ],
+            [
+              113.8600583,
+              22.1833072
+            ],
+            [
+              113.8648015,
+              22.1784596
+            ],
+            [
+              113.8690089,
+              22.1732047
+            ],
+            [
+              113.87264,
+              22.1675931
+            ],
+            [
+              113.8756598,
+              22.1616789
+            ],
+            [
+              113.8780393,
+              22.155519
+            ],
+            [
+              113.8797554,
+              22.1491727
+            ],
+            [
+              113.8807918,
+              22.1427012
+            ],
+            [
+              113.8811383,
+              22.1361667
+            ],
+            [
+              113.8807918,
+              22.1296322
+            ],
+            [
+              113.8797554,
+              22.1231607
+            ],
+            [
+              113.8780393,
+              22.1168144
+            ],
+            [
+              113.8756598,
+              22.1106545
+            ],
+            [
+              113.87264,
+              22.1047403
+            ],
+            [
+              113.8690089,
+              22.0991287
+            ],
+            [
+              113.8648015,
+              22.0938738
+            ],
+            [
+              113.8600583,
+              22.0890262
+            ],
+            [
+              113.854825,
+              22.0846327
+            ],
+            [
+              113.849152,
+              22.0807354
+            ],
+            [
+              113.8430939,
+              22.0773719
+            ],
+            [
+              113.836709,
+              22.0745747
+            ],
+            [
+              113.830059,
+              22.0723707
+            ],
+            [
+              113.8232077,
+              22.070781
+            ],
+            [
+              113.8162212,
+              22.0698211
+            ],
+            [
+              113.8091667,
+              22.0695
+            ],
+            [
+              113.8021122,
+              22.0698211
+            ],
+            [
+              113.7951257,
+              22.070781
+            ],
+            [
+              113.7882744,
+              22.0723707
+            ],
+            [
+              113.7816244,
+              22.0745747
+            ],
+            [
+              113.7752395,
+              22.0773719
+            ],
+            [
+              113.7691814,
+              22.0807354
+            ],
+            [
+              113.7635084,
+              22.0846327
+            ],
+            [
+              113.7582751,
+              22.0890262
+            ],
+            [
+              113.7535319,
+              22.0938738
+            ],
+            [
+              113.7493245,
+              22.0991287
+            ],
+            [
+              113.7456934,
+              22.1047403
+            ],
+            [
+              113.7426736,
+              22.1106545
+            ],
+            [
+              113.7402941,
+              22.1168144
+            ],
+            [
+              113.738578,
+              22.1231607
+            ],
+            [
+              113.7375416,
+              22.1296322
+            ],
+            [
+              113.7371951,
+              22.1361667
+            ],
+            [
+              113.7375416,
+              22.1427012
+            ],
+            [
+              113.738578,
+              22.1491727
+            ],
+            [
+              113.7402941,
+              22.155519
+            ],
+            [
+              113.7426736,
+              22.1616789
+            ],
+            [
+              113.7456934,
+              22.1675931
+            ],
+            [
+              113.7493245,
+              22.1732047
+            ],
+            [
+              113.7535319,
+              22.1784596
+            ],
+            [
+              113.7582751,
+              22.1833072
+            ],
+            [
+              113.7635084,
+              22.1877007
+            ],
+            [
+              113.7691814,
+              22.191598
+            ],
+            [
+              113.7752395,
+              22.1949615
+            ],
+            [
+              113.7816244,
+              22.1977587
+            ],
+            [
+              113.7882744,
+              22.1999627
+            ],
+            [
+              113.7951257,
+              22.2015524
+            ],
+            [
+              113.8021122,
+              22.2025123
+            ],
+            [
+              113.8091667,
+              22.2028334
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "feature_type": "coastal_caution_zone",
+        "feature_type_en": "Coastal Caution Zone",
+        "zone_id": "caution_33",
+        "zone_no": 33,
+        "shape_type": "circle",
+        "center_lat": 22.1361667,
+        "center_lng": 113.8091667,
+        "center_dms": "22°08.17′N, 113°48.55′E",
+        "radius_nm": 4,
+        "radius_km": 7.408,
+        "feature_name_en": "33. Guishan",
+        "feature_name": "33. 桂山",
+        "section_name_en": "China Coastal Caution & High-Risk Zones (38)",
+        "section_name_zh": "沿海商渔船防碰撞高风险警示区 (38处)",
+        "stroke": "#d97706",
+        "fill": "#fbbf24",
+        "fill_opacity": 0.22,
+        "description": "Coastal Caution Zone #33 (Guishan / 桂山) — Circular area centered at 22°08.17′N, 113°48.55′E with radius 4 NM (7.408 km). Exercise heightened caution and maintain sharp lookout."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              110.968,
+              20.5888334
+            ],
+            [
+              110.9749773,
+              20.5885123
+            ],
+            [
+              110.9818874,
+              20.5875524
+            ],
+            [
+              110.9886637,
+              20.5859627
+            ],
+            [
+              110.995241,
+              20.5837587
+            ],
+            [
+              111.001556,
+              20.5809615
+            ],
+            [
+              111.0075479,
+              20.577598
+            ],
+            [
+              111.0131588,
+              20.5737007
+            ],
+            [
+              111.0183349,
+              20.5693072
+            ],
+            [
+              111.0230262,
+              20.5644596
+            ],
+            [
+              111.0271875,
+              20.5592047
+            ],
+            [
+              111.0307789,
+              20.5535931
+            ],
+            [
+              111.0337657,
+              20.5476789
+            ],
+            [
+              111.0361191,
+              20.541519
+            ],
+            [
+              111.0378165,
+              20.5351727
+            ],
+            [
+              111.0388415,
+              20.5287012
+            ],
+            [
+              111.0391843,
+              20.5221667
+            ],
+            [
+              111.0388415,
+              20.5156322
+            ],
+            [
+              111.0378165,
+              20.5091607
+            ],
+            [
+              111.0361191,
+              20.5028144
+            ],
+            [
+              111.0337657,
+              20.4966545
+            ],
+            [
+              111.0307789,
+              20.4907403
+            ],
+            [
+              111.0271875,
+              20.4851287
+            ],
+            [
+              111.0230262,
+              20.4798738
+            ],
+            [
+              111.0183349,
+              20.4750262
+            ],
+            [
+              111.0131588,
+              20.4706327
+            ],
+            [
+              111.0075479,
+              20.4667354
+            ],
+            [
+              111.001556,
+              20.4633719
+            ],
+            [
+              110.995241,
+              20.4605747
+            ],
+            [
+              110.9886637,
+              20.4583707
+            ],
+            [
+              110.9818874,
+              20.456781
+            ],
+            [
+              110.9749773,
+              20.4558211
+            ],
+            [
+              110.968,
+              20.4555
+            ],
+            [
+              110.9610227,
+              20.4558211
+            ],
+            [
+              110.9541126,
+              20.456781
+            ],
+            [
+              110.9473363,
+              20.4583707
+            ],
+            [
+              110.940759,
+              20.4605747
+            ],
+            [
+              110.934444,
+              20.4633719
+            ],
+            [
+              110.9284521,
+              20.4667354
+            ],
+            [
+              110.9228412,
+              20.4706327
+            ],
+            [
+              110.9176651,
+              20.4750262
+            ],
+            [
+              110.9129738,
+              20.4798738
+            ],
+            [
+              110.9088125,
+              20.4851287
+            ],
+            [
+              110.9052211,
+              20.4907403
+            ],
+            [
+              110.9022343,
+              20.4966545
+            ],
+            [
+              110.8998809,
+              20.5028144
+            ],
+            [
+              110.8981835,
+              20.5091607
+            ],
+            [
+              110.8971585,
+              20.5156322
+            ],
+            [
+              110.8968157,
+              20.5221667
+            ],
+            [
+              110.8971585,
+              20.5287012
+            ],
+            [
+              110.8981835,
+              20.5351727
+            ],
+            [
+              110.8998809,
+              20.541519
+            ],
+            [
+              110.9022343,
+              20.5476789
+            ],
+            [
+              110.9052211,
+              20.5535931
+            ],
+            [
+              110.9088125,
+              20.5592047
+            ],
+            [
+              110.9129738,
+              20.5644596
+            ],
+            [
+              110.9176651,
+              20.5693072
+            ],
+            [
+              110.9228412,
+              20.5737007
+            ],
+            [
+              110.9284521,
+              20.577598
+            ],
+            [
+              110.934444,
+              20.5809615
+            ],
+            [
+              110.940759,
+              20.5837587
+            ],
+            [
+              110.9473363,
+              20.5859627
+            ],
+            [
+              110.9541126,
+              20.5875524
+            ],
+            [
+              110.9610227,
+              20.5885123
+            ],
+            [
+              110.968,
+              20.5888334
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "feature_type": "coastal_caution_zone",
+        "feature_type_en": "Coastal Caution Zone",
+        "zone_id": "caution_34",
+        "zone_no": 34,
+        "shape_type": "circle",
+        "center_lat": 20.5221667,
+        "center_lng": 110.968,
+        "center_dms": "20°31.33′N, 110°58.08′E",
+        "radius_nm": 4,
+        "radius_km": 7.408,
+        "feature_name_en": "34. East of Leizhou Peninsula / South Zhanjiang",
+        "feature_name": "34. 雷州半岛东 / 湛江南部",
+        "section_name_en": "China Coastal Caution & High-Risk Zones (38)",
+        "section_name_zh": "沿海商渔船防碰撞高风险警示区 (38处)",
+        "stroke": "#d97706",
+        "fill": "#fbbf24",
+        "fill_opacity": 0.22,
+        "description": "Coastal Caution Zone #34 (East of Leizhou Peninsula / South Zhanjiang / 雷州半岛东 / 湛江南部) — Circular area centered at 20°31.33′N, 110°58.08′E with radius 4 NM (7.408 km). Exercise heightened caution and maintain sharp lookout."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              111.0846667,
+              20.2335
+            ],
+            [
+              110.9628333,
+              20.2331667
+            ],
+            [
+              110.9568333,
+              20.2781667
+            ],
+            [
+              111.0736667,
+              20.322
+            ],
+            [
+              111.0846667,
+              20.2335
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "feature_type": "coastal_caution_zone",
+        "feature_type_en": "Coastal Caution Zone",
+        "zone_id": "caution_35",
+        "zone_no": 35,
+        "shape_type": "polygon",
+        "feature_name_en": "35. East Entrance of Middle Channel, Qiongzhou Strait",
+        "feature_name": "35. 琼州海峡中水道的东进口",
+        "section_name_en": "China Coastal Caution & High-Risk Zones (38)",
+        "section_name_zh": "沿海商渔船防碰撞高风险警示区 (38处)",
+        "stroke": "#d97706",
+        "fill": "#fbbf24",
+        "fill_opacity": 0.22,
+        "description": "Coastal Caution Zone #35 (East Entrance of Middle Channel, Qiongzhou Strait / 琼州海峡中水道的东进口) — 4-point polygon. High traffic convergence / fishing density; exercise heightened caution and maintain sharp lookout."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              109.8516667,
+              20.2226666
+            ],
+            [
+              109.8603667,
+              20.2222654
+            ],
+            [
+              109.868983,
+              20.2210654
+            ],
+            [
+              109.8774325,
+              20.2190783
+            ],
+            [
+              109.8856338,
+              20.2163233
+            ],
+            [
+              109.893508,
+              20.2128267
+            ],
+            [
+              109.9009793,
+              20.2086224
+            ],
+            [
+              109.9079756,
+              20.2037508
+            ],
+            [
+              109.9144297,
+              20.1982589
+            ],
+            [
+              109.9202793,
+              20.1921994
+            ],
+            [
+              109.9254682,
+              20.1856308
+            ],
+            [
+              109.9299463,
+              20.1786164
+            ],
+            [
+              109.9336705,
+              20.1712236
+            ],
+            [
+              109.936605,
+              20.1635237
+            ],
+            [
+              109.9387215,
+              20.1555908
+            ],
+            [
+              109.9399996,
+              20.1475014
+            ],
+            [
+              109.940427,
+              20.1393333
+            ],
+            [
+              109.9399996,
+              20.1311652
+            ],
+            [
+              109.9387215,
+              20.1230758
+            ],
+            [
+              109.936605,
+              20.1151429
+            ],
+            [
+              109.9336705,
+              20.107443
+            ],
+            [
+              109.9299463,
+              20.1000502
+            ],
+            [
+              109.9254682,
+              20.0930358
+            ],
+            [
+              109.9202793,
+              20.0864672
+            ],
+            [
+              109.9144297,
+              20.0804077
+            ],
+            [
+              109.9079756,
+              20.0749158
+            ],
+            [
+              109.9009793,
+              20.0700442
+            ],
+            [
+              109.893508,
+              20.0658399
+            ],
+            [
+              109.8856338,
+              20.0623433
+            ],
+            [
+              109.8774325,
+              20.0595883
+            ],
+            [
+              109.868983,
+              20.0576012
+            ],
+            [
+              109.8603667,
+              20.0564012
+            ],
+            [
+              109.8516667,
+              20.056
+            ],
+            [
+              109.8429667,
+              20.0564012
+            ],
+            [
+              109.8343504,
+              20.0576012
+            ],
+            [
+              109.8259009,
+              20.0595883
+            ],
+            [
+              109.8176996,
+              20.0623433
+            ],
+            [
+              109.8098254,
+              20.0658399
+            ],
+            [
+              109.8023541,
+              20.0700442
+            ],
+            [
+              109.7953578,
+              20.0749158
+            ],
+            [
+              109.7889037,
+              20.0804077
+            ],
+            [
+              109.7830541,
+              20.0864672
+            ],
+            [
+              109.7778652,
+              20.0930358
+            ],
+            [
+              109.7733871,
+              20.1000502
+            ],
+            [
+              109.7696629,
+              20.107443
+            ],
+            [
+              109.7667284,
+              20.1151429
+            ],
+            [
+              109.7646119,
+              20.1230758
+            ],
+            [
+              109.7633338,
+              20.1311652
+            ],
+            [
+              109.7629064,
+              20.1393333
+            ],
+            [
+              109.7633338,
+              20.1475014
+            ],
+            [
+              109.7646119,
+              20.1555908
+            ],
+            [
+              109.7667284,
+              20.1635237
+            ],
+            [
+              109.7696629,
+              20.1712236
+            ],
+            [
+              109.7733871,
+              20.1786164
+            ],
+            [
+              109.7778652,
+              20.1856308
+            ],
+            [
+              109.7830541,
+              20.1921994
+            ],
+            [
+              109.7889037,
+              20.1982589
+            ],
+            [
+              109.7953578,
+              20.2037508
+            ],
+            [
+              109.8023541,
+              20.2086224
+            ],
+            [
+              109.8098254,
+              20.2128267
+            ],
+            [
+              109.8176996,
+              20.2163233
+            ],
+            [
+              109.8259009,
+              20.2190783
+            ],
+            [
+              109.8343504,
+              20.2210654
+            ],
+            [
+              109.8429667,
+              20.2222654
+            ],
+            [
+              109.8516667,
+              20.2226666
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "feature_type": "coastal_caution_zone",
+        "feature_type_en": "Coastal Caution Zone",
+        "zone_id": "caution_36",
+        "zone_no": 36,
+        "shape_type": "circle",
+        "center_lat": 20.1393333,
+        "center_lng": 109.8516667,
+        "center_dms": "20°08.36′N, 109°51.10′E",
+        "radius_nm": 5,
+        "radius_km": 9.26,
+        "feature_name_en": "36. West Entrance of Qiongzhou Strait",
+        "feature_name": "36. 琼州海峡西口",
+        "section_name_en": "China Coastal Caution & High-Risk Zones (38)",
+        "section_name_zh": "沿海商渔船防碰撞高风险警示区 (38处)",
+        "stroke": "#d97706",
+        "fill": "#fbbf24",
+        "fill_opacity": 0.22,
+        "description": "Coastal Caution Zone #36 (West Entrance of Qiongzhou Strait / 琼州海峡西口) — Circular area centered at 20°08.36′N, 109°51.10′E with radius 5 NM (9.26 km). Exercise heightened caution and maintain sharp lookout."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              109.4575,
+              20.6233333
+            ],
+            [
+              109.359,
+              20.5253333
+            ],
+            [
+              109.0938333,
+              20.7896667
+            ],
+            [
+              109.1936667,
+              20.8835
+            ],
+            [
+              109.4575,
+              20.6233333
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "feature_type": "coastal_caution_zone",
+        "feature_type_en": "Coastal Caution Zone",
+        "zone_id": "caution_37",
+        "zone_no": 37,
+        "shape_type": "polygon",
+        "feature_name_en": "37. South Section of West Weizhou Island Route",
+        "feature_name": "37. 涠洲岛西航路南段",
+        "section_name_en": "China Coastal Caution & High-Risk Zones (38)",
+        "section_name_zh": "沿海商渔船防碰撞高风险警示区 (38处)",
+        "stroke": "#d97706",
+        "fill": "#fbbf24",
+        "fill_opacity": 0.22,
+        "description": "Coastal Caution Zone #37 (South Section of West Weizhou Island Route / 涠洲岛西航路南段) — 4-point polygon. High traffic convergence / fishing density; exercise heightened caution and maintain sharp lookout."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              108.6353333,
+              21.5273334
+            ],
+            [
+              108.6423546,
+              21.5270123
+            ],
+            [
+              108.6493082,
+              21.5260524
+            ],
+            [
+              108.6561273,
+              21.5244627
+            ],
+            [
+              108.6627461,
+              21.5222587
+            ],
+            [
+              108.6691009,
+              21.5194615
+            ],
+            [
+              108.6751305,
+              21.516098
+            ],
+            [
+              108.6807768,
+              21.5122007
+            ],
+            [
+              108.6859855,
+              21.5078072
+            ],
+            [
+              108.6907064,
+              21.5029596
+            ],
+            [
+              108.694894,
+              21.4977047
+            ],
+            [
+              108.698508,
+              21.4920931
+            ],
+            [
+              108.7015136,
+              21.4861789
+            ],
+            [
+              108.7038819,
+              21.480019
+            ],
+            [
+              108.70559,
+              21.4736727
+            ],
+            [
+              108.7066214,
+              21.4672012
+            ],
+            [
+              108.7069664,
+              21.4606667
+            ],
+            [
+              108.7066214,
+              21.4541322
+            ],
+            [
+              108.70559,
+              21.4476607
+            ],
+            [
+              108.7038819,
+              21.4413144
+            ],
+            [
+              108.7015136,
+              21.4351545
+            ],
+            [
+              108.698508,
+              21.4292403
+            ],
+            [
+              108.694894,
+              21.4236287
+            ],
+            [
+              108.6907064,
+              21.4183738
+            ],
+            [
+              108.6859855,
+              21.4135262
+            ],
+            [
+              108.6807768,
+              21.4091327
+            ],
+            [
+              108.6751305,
+              21.4052354
+            ],
+            [
+              108.6691009,
+              21.4018719
+            ],
+            [
+              108.6627461,
+              21.3990747
+            ],
+            [
+              108.6561273,
+              21.3968707
+            ],
+            [
+              108.6493082,
+              21.395281
+            ],
+            [
+              108.6423546,
+              21.3943211
+            ],
+            [
+              108.6353333,
+              21.394
+            ],
+            [
+              108.628312,
+              21.3943211
+            ],
+            [
+              108.6213584,
+              21.395281
+            ],
+            [
+              108.6145393,
+              21.3968707
+            ],
+            [
+              108.6079205,
+              21.3990747
+            ],
+            [
+              108.6015657,
+              21.4018719
+            ],
+            [
+              108.5955361,
+              21.4052354
+            ],
+            [
+              108.5898898,
+              21.4091327
+            ],
+            [
+              108.5846811,
+              21.4135262
+            ],
+            [
+              108.5799602,
+              21.4183738
+            ],
+            [
+              108.5757726,
+              21.4236287
+            ],
+            [
+              108.5721586,
+              21.4292403
+            ],
+            [
+              108.569153,
+              21.4351545
+            ],
+            [
+              108.5667847,
+              21.4413144
+            ],
+            [
+              108.5650766,
+              21.4476607
+            ],
+            [
+              108.5640452,
+              21.4541322
+            ],
+            [
+              108.5637002,
+              21.4606667
+            ],
+            [
+              108.5640452,
+              21.4672012
+            ],
+            [
+              108.5650766,
+              21.4736727
+            ],
+            [
+              108.5667847,
+              21.480019
+            ],
+            [
+              108.569153,
+              21.4861789
+            ],
+            [
+              108.5721586,
+              21.4920931
+            ],
+            [
+              108.5757726,
+              21.4977047
+            ],
+            [
+              108.5799602,
+              21.5029596
+            ],
+            [
+              108.5846811,
+              21.5078072
+            ],
+            [
+              108.5898898,
+              21.5122007
+            ],
+            [
+              108.5955361,
+              21.516098
+            ],
+            [
+              108.6015657,
+              21.5194615
+            ],
+            [
+              108.6079205,
+              21.5222587
+            ],
+            [
+              108.6145393,
+              21.5244627
+            ],
+            [
+              108.6213584,
+              21.5260524
+            ],
+            [
+              108.628312,
+              21.5270123
+            ],
+            [
+              108.6353333,
+              21.5273334
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "feature_type": "coastal_caution_zone",
+        "feature_type_en": "Coastal Caution Zone",
+        "zone_id": "caution_38",
+        "zone_no": 38,
+        "shape_type": "circle",
+        "center_lat": 21.4606667,
+        "center_lng": 108.6353333,
+        "center_dms": "21°27.64′N, 108°38.12′E",
+        "radius_nm": 4,
+        "radius_km": 7.408,
+        "feature_name_en": "38. South of Qinzhou Bay",
+        "feature_name": "38. 钦州湾南部",
+        "section_name_en": "China Coastal Caution & High-Risk Zones (38)",
+        "section_name_zh": "沿海商渔船防碰撞高风险警示区 (38处)",
+        "stroke": "#d97706",
+        "fill": "#fbbf24",
+        "fill_opacity": 0.22,
+        "description": "Coastal Caution Zone #38 (South of Qinzhou Bay / 钦州湾南部) — Circular area centered at 21°27.64′N, 108°38.12′E with radius 4 NM (7.408 km). Exercise heightened caution and maintain sharp lookout."
       }
     }
   ]
