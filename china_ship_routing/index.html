@@ -31,6 +31,11 @@
       --inner-color: #0984e3;
       --warn-color: #d63031;
       --caution-color: #f59e0b;
+      --aqua-color: #0d9488;
+      --shandong-corridor-color: #0284c7;
+      --shandong-track-color: #4f46e5;
+      --planned-color: #64748b;
+      --ecdis-color: #db2777;
       --sidebar-width: 440px;
     }
 
@@ -356,6 +361,36 @@
     .tag-inner { background: var(--inner-color); }
     .tag-warn { background: var(--warn-color); }
     .tag-caution { background: var(--caution-color); color: #070e17; }
+    .tag-aqua { background: var(--aqua-color); }
+    .tag-corridor { background: var(--shandong-corridor-color); }
+    .tag-track { background: var(--shandong-track-color); }
+    .tag-planned { background: var(--planned-color); }
+    .tag-ecdis { background: var(--ecdis-color); }
+    .mini-pill {
+      font-size: 0.58rem;
+      padding: 1px 4px;
+      border-radius: 3px;
+      font-weight: 700;
+      margin-left: 4px;
+      flex-shrink: 0;
+    }
+    .mini-pill-warn { background: #fee2e2; color: #b91c1c; border: 1px solid #fca5a5; }
+    .mini-pill-ok { background: #dcfce7; color: #166534; border: 1px solid #86efac; }
+    .mini-pill-plan { background: #f1f5f9; color: #475569; border: 1px solid #cbd5e1; }
+    .rules-banner {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-radius: 6px;
+      padding: 7px 10px;
+      margin-bottom: 10px;
+      font-size: 0.70rem;
+      color: #334155;
+    }
+    .rules-banner summary {
+      cursor: pointer;
+      font-weight: 700;
+      color: var(--navy-900);
+    }
 
     /* INSPECTOR DRAWER / PANEL */
     #detail-panel {
@@ -1205,25 +1240,25 @@
         </div>
       </div>
       <div class="sidebar-subtitle" id="hdr-sub">China Coastal Ship Routeing Systems & Public Routes</div>
-      <div class="doc-badge" id="hdr-badge">PRC MSA Official System • Huatai Circular [2026] 02 • CGCS2000</div>
+      <div class="doc-badge" id="hdr-badge">PRC MSA Official • Bohai TSS 2026 • Shandong 73 Routes • CGCS2000</div>
     </div>
 
     <!-- STATS -->
     <div class="stats-bar">
       <div class="stat-item">
-        <div class="stat-val" id="stat-sec">6</div>
+        <div class="stat-val" id="stat-sec">7</div>
         <div class="stat-lbl" id="lbl-sec">Sections</div>
       </div>
       <div class="stat-item">
-        <div class="stat-val" id="stat-tss">30</div>
+        <div class="stat-val" id="stat-tss">36</div>
         <div class="stat-lbl" id="lbl-tss">TSS Schemes</div>
       </div>
       <div class="stat-item">
-        <div class="stat-val" id="stat-routes" style="color: #00d2d3;">23</div>
-        <div class="stat-lbl" id="lbl-routes">National Routes</div>
+        <div class="stat-val" id="stat-routes" style="color: #00d2d3;">96</div>
+        <div class="stat-lbl" id="lbl-routes">All Routes</div>
       </div>
       <div class="stat-item">
-        <div class="stat-val" id="stat-prec">10</div>
+        <div class="stat-val" id="stat-prec">11</div>
         <div class="stat-lbl" id="lbl-prec">Precautionary</div>
       </div>
       <div class="stat-item">
@@ -1231,8 +1266,8 @@
         <div class="stat-lbl" id="lbl-warn">Warning Zones</div>
       </div>
       <div class="stat-item">
-        <div class="stat-val" id="stat-caution" style="color: #fbbf24;">38</div>
-        <div class="stat-lbl" id="lbl-caution">Caution</div>
+        <div class="stat-val" id="stat-caution" style="color: #fbbf24;">41</div>
+        <div class="stat-lbl" id="lbl-caution">Caution/Fish</div>
       </div>
     </div>
 
@@ -1259,22 +1294,37 @@
       </div>
 
       <select id="section-select" class="section-select">
-        <option value="all">🌐 All Routing Systems & Public Routes</option>
-        <optgroup label="⚓ Liaoning Coastal Routeing (辽宁沿海定线制)">
-          <option value="1">1. North of Yellow Sea (黄海北部)</option>
-          <option value="2">2. Laotieshan Channel to N. Bohai (渤海北部)</option>
-          <option value="3">3. Laotieshan Channel to NW. Bohai (渤海西北部)</option>
-          <option value="4">4. Laotieshan Channel to W. Bohai - Liaoning (渤海西部)</option>
-          <option value="5">5. Dalian Port Dashanshan Channel (大连港大三山)</option>
-          <option value="6">6. Laotieshan Channel (老铁山水道)</option>
+        <option value="all">🌐 All Routing Systems, TSS & Routes</option>
+        <optgroup label="⚓ Traffic Separation Schemes (船舶定线制)">
+          <option value="1">1. Liaoning: North of Yellow Sea (黄海北部)</option>
+          <option value="2">2. Liaoning: Laotieshan to N. Bohai (渤海北部)</option>
+          <option value="3">3. Liaoning: Laotieshan to NW. Bohai (渤海西北部)</option>
+          <option value="4">4. Liaoning: Laotieshan to W. Bohai (渤海西部)</option>
+          <option value="5">5. Liaoning: Dalian Dashanshan Channel (大三山水道)</option>
+          <option value="6">6. Liaoning: Laotieshan Channel (老铁山水道)</option>
+          <option value="7">7. Bohai Strait Eastern Waters TSS 2026 [Eff. 2027-02-01]</option>
         </optgroup>
         <optgroup label="🚢 National Coastal Public Routes (全国沿海公共航路)">
-          <option value="national_outer">7. National Outer Public Routes (沿海外航路 - 10)</option>
-          <option value="national_inner">8. National Inner Public Routes (沿海内航路 - 13)</option>
+          <option value="national_outer">8. National Outer Public Routes (沿海外航路 - 10)</option>
+          <option value="national_inner">9. National Inner Public Routes (沿海内航路 - 13)</option>
         </optgroup>
-        <optgroup label="⚠️ Navigation Warnings & Caution Zones (航行警示区)">
-          <option value="warning_zones">9. Zhejiang/Zhoushan Warning Zones (禁航警示区 - 2)</option>
-          <option value="caution_zones">10. Coastal Caution & High-Risk Zones (沿海警示区 - 38)</option>
+        <optgroup label="🧭 Shandong & Cross-Province Routes (山东及跨省推荐航路 - 73)">
+          <option value="shandong_all">All Shandong & Cross-Province Routes (73)</option>
+          <option value="shandong_3.1">3.1 Southern Bohai Sea Waters (6)</option>
+          <option value="shandong_3.2">3.2 East of Bohai Strait (8)</option>
+          <option value="shandong_3.3">3.3 Yellow Sea Waters (8)</option>
+          <option value="shandong_3.4">3.4 Dongying Waters (9)</option>
+          <option value="shandong_3.5">3.5 Rizhao Waters (10)</option>
+          <option value="shandong_3.6">3.6 Yantai Waters (7)</option>
+          <option value="shandong_3.7">3.7 Qingdao Waters (7)</option>
+          <option value="shandong_3.8">3.8 Cross-Province Routes (16)</option>
+          <option value="shandong_3.9">3.9 China N-S Corridor [Planned] (2)</option>
+          <option value="ecdis_merged">📐 ECDIS Continuous Merged Lines (78 BC + 17 TC)</option>
+        </optgroup>
+        <optgroup label="⚠️ Navigation Warnings, Caution & Fishing Zones">
+          <option value="warning_zones">Zhejiang/Zhoushan No-Sail Warning Zones (2)</option>
+          <option value="caution_zones">Coastal Collision Caution Zones (38)</option>
+          <option value="aquaculture_zones">🐟 Laizhou Port Aquaculture / Fish Fields (3)</option>
         </optgroup>
       </select>
 
@@ -1285,11 +1335,26 @@
         <span class="layer-chip active" data-type="national_inner">
           <span class="chip-dot" style="background: var(--inner-color);"></span><span class="chip-text">National Inner</span>
         </span>
+        <span class="layer-chip active" data-type="shandong_corridors">
+          <span class="chip-dot" style="background: var(--shandong-corridor-color);"></span><span class="chip-text">Shandong Corridors</span>
+        </span>
+        <span class="layer-chip active" data-type="shandong_tracks">
+          <span class="chip-dot" style="background: var(--shandong-track-color);"></span><span class="chip-text">Shandong Tracks</span>
+        </span>
+        <span class="layer-chip active" data-type="shandong_planned">
+          <span class="chip-dot" style="background: var(--planned-color);"></span><span class="chip-text">Planned Routes</span>
+        </span>
+        <span class="layer-chip" data-type="ecdis_merged">
+          <span class="chip-dot" style="background: var(--ecdis-color);"></span><span class="chip-text">ECDIS Merged</span>
+        </span>
         <span class="layer-chip active" data-type="warning_zones">
           <span class="chip-dot" style="background: var(--warn-color);"></span><span class="chip-text">Warning Zones</span>
         </span>
         <span class="layer-chip active" data-type="caution_zones">
           <span class="chip-dot" style="background: var(--caution-color);"></span><span class="chip-text">Caution Zones (38)</span>
+        </span>
+        <span class="layer-chip active" data-type="aquaculture_zones">
+          <span class="chip-dot" style="background: var(--aqua-color);"></span><span class="chip-text">Fishing / Aqua (3)</span>
         </span>
         <span class="layer-chip active" data-type="sep_zones">
           <span class="chip-dot" style="background: var(--sep-zone-color);"></span><span class="chip-text">Separation Zones</span>
@@ -1298,7 +1363,7 @@
           <span class="chip-dot" style="background: var(--sep-line-color);"></span><span class="chip-text">Separation Lines</span>
         </span>
         <span class="layer-chip active" data-type="boundaries">
-          <span class="chip-dot" style="background: var(--boundary-color);"></span><span class="chip-text">Boundaries</span>
+          <span class="chip-dot" style="background: var(--boundary-color);"></span><span class="chip-text">TSS Boundaries</span>
         </span>
         <span class="layer-chip active" data-type="precautionary">
           <span class="chip-dot" style="background: var(--prec-color);"></span><span class="chip-text">Precautionary</span>
@@ -1397,7 +1462,7 @@
       <button id="btn-quick-compare" class="lang-toggle-btn" style="border-color:var(--teal-accent); color:var(--teal-accent); display:flex; align-items:center; gap:4px;" title="Import route for comparison">
         <i class="fa-solid fa-code-compare"></i> <span id="quick-compare-txt">Compare Route</span>
       </button>
-      <span class="engine-tag" id="basemap-tag"></div>OPENSTREETMAP</span>
+      <span class="engine-tag" id="basemap-tag">OPENSTREETMAP</span>
   </div>
 
   <!-- REALTIME CURSOR HUD -->
@@ -1440,22 +1505,27 @@
     en: {
       title: "⚓ China Ship Routing",
       sub: "China Coastal Ship Routeing Systems & Public Routes (中国船舶定线制与全国沿海公共航路)",
-      badge: "PRC MSA Official System • Huatai Circular [2026] 02 • CGCS2000",
+      badge: "PRC MSA Official • Bohai TSS 2026 • Shandong 73 Routes • CGCS2000",
       lblSec: "Sections",
       lblTss: "TSS Schemes",
-      lblRoutes: "National Routes",
+      lblRoutes: "All Routes",
       lblPrec: "Precautionary",
       lblWarn: "Warning Zones",
-      lblCaution: "Caution",
-      searchPlaceholder: "Search routes, schemes, waypoints (e.g. Tianjin, Yellow, 010°)...",
-      allSections: "🌐 All Routing Systems & Public Routes",
+      lblCaution: "Caution/Fish",
+      searchPlaceholder: "Search routes, schemes, waypoints (e.g. Tianjin, Qingdao, B07, 301°)...",
+      allSections: "🌐 All Routing Systems, TSS & Routes",
       natOuter: "National Outer",
       natInner: "National Inner",
+      shandongCorridors: "Shandong Corridors",
+      shandongTracks: "Shandong Tracks",
+      shandongPlanned: "Planned Routes",
+      ecdisMerged: "ECDIS Merged",
       warnZones: "Warning Zones",
       cautionZones: "Caution Zones (38)",
+      aquaZones: "Fishing / Aqua (3)",
       sepZones: "Separation Zones",
       sepLines: "Separation Lines",
-      boundaries: "Boundaries",
+      boundaries: "TSS Boundaries",
       precAreas: "Precautionary",
       junctions: "Junctions",
       flowHeadings: "Flow Headings",
@@ -1471,6 +1541,11 @@
       schemeTagInner: "INNER",
       schemeTagWarn: "WARNING",
       schemeTagCaution: "CAUTION",
+      schemeTagAqua: "FISH/AQUA",
+      schemeTagCorridor: "CORRIDOR",
+      schemeTagTrack: "TRACK",
+      schemeTagPlanned: "PLANNED",
+      schemeTagEcdis: "ECDIS",
       noResults: "No matching routes or schemes found",
       radius: "Radius",
       centerCoords: "Center Point",
@@ -1494,6 +1569,12 @@
       cardWarnSub: "浙江/舟山沿海水域航行警示区 (2 Zones)",
       cardCautionTitle: "Coastal Caution & High-Risk Zones",
       cardCautionSub: "全国沿海防碰撞高风险警示区 (38 Zones)",
+      cardAquaTitle: "Laizhou Port Aquaculture / Fish Field Areas",
+      cardAquaSub: "Lu Hang Jing 374/23 (Yantai MSA) — Keep Clear (3 Polygons)",
+      cardShandongTitle: "Shandong & Cross-Province Recommended Routes",
+      cardShandongSub: "73 Official & Planned Routes (Boundary Corridors + Centerlines)",
+      cardEcdisTitle: "ECDIS Continuous Merged Lines (Shared Endpoints)",
+      cardEcdisSub: "78 Boundary Chains + 17 Track Chains (25 Duplicate WPs Saved)",
       tabRouting: "China Routing Systems",
       tabCompare: "Route Compare",
       compareBadgeNew: "NEW",
@@ -1531,22 +1612,27 @@
     zh: {
       title: "⚓ 中国沿海船舶定线制",
       sub: "中国沿海船舶定线制与全国沿海公共航路 (China Ship Routing & Public Routes)",
-      badge: "中国海事局官方规范 • 华泰海事通函 [2026] 02 • CGCS2000",
+      badge: "中国海事局官方规范 • 渤海海峡2026新定线制 • 山东73条推荐航路 • CGCS2000",
       lblSec: "定线航区",
       lblTss: "分道通航制",
-      lblRoutes: "公共航路",
+      lblRoutes: "全部航路",
       lblPrec: "警戒区",
       lblWarn: "航行警示区",
-      lblCaution: "高风险区",
-      searchPlaceholder: "搜索航路、分道通航、警示区 (例: 天津, 警戒区, 010°)...",
-      allSections: "🌐 全网定线制与公共航路",
+      lblCaution: "警示/养殖",
+      searchPlaceholder: "搜索航路、分道通航、养殖区 (例: 青岛, 莱州, B07, 301°)...",
+      allSections: "🌐 全网定线制与推荐航路",
       natOuter: "沿海外航路",
       natInner: "沿海内航路",
+      shandongCorridors: "山东边界航路",
+      shandongTracks: "山东中心航线",
+      shandongPlanned: "规划未发布",
+      ecdisMerged: "ECDIS合并链",
       warnZones: "航行警示区",
       cautionZones: "高风险警示区 (38)",
+      aquaZones: "水产养殖区 (3)",
       sepZones: "分隔带",
       sepLines: "分隔线",
-      boundaries: "边界线",
+      boundaries: "TSS边界线",
       precAreas: "警戒区",
       junctions: "连接处",
       flowHeadings: "航向标",
@@ -1562,6 +1648,11 @@
       schemeTagInner: "内航路",
       schemeTagWarn: "警示区",
       schemeTagCaution: "警戒",
+      schemeTagAqua: "养殖/渔区",
+      schemeTagCorridor: "边界航路",
+      schemeTagTrack: "推荐航线",
+      schemeTagPlanned: "规划",
+      schemeTagEcdis: "ECDIS链",
       noResults: "没有找到匹配的定线制方案或航路",
       radius: "半径",
       centerCoords: "圆心坐标",
@@ -1585,6 +1676,12 @@
       cardWarnSub: "浙江/舟山水域黄色/橙色警示区 (2 处)",
       cardCautionTitle: "沿海防碰撞高风险警示区",
       cardCautionSub: "China Coastal Caution & High-Risk Zones (38 处)",
+      cardAquaTitle: "莱州港北部水产养殖/渔场警示区",
+      cardAquaSub: "鲁航警 374/23 (烟台海事局) — 注意避让 (3 处)",
+      cardShandongTitle: "山东沿海及跨省推荐航路 (73 条)",
+      cardShandongSub: "含47条边界通道及26条中心航线",
+      cardEcdisTitle: "ECDIS 连续合并航线 (共端点合并)",
+      cardEcdisSub: "78条边界链 + 17条航线链 (减少25个重复转向点)",
       tabRouting: "中国定线制",
       tabCompare: "航线比对",
       compareBadgeNew: "新功能",
@@ -1683,8 +1780,13 @@
   const layerGroups = {
     national_outer: L.layerGroup().addTo(map),
     national_inner: L.layerGroup().addTo(map),
+    shandong_corridors: L.layerGroup().addTo(map),
+    shandong_tracks: L.layerGroup().addTo(map),
+    shandong_planned: L.layerGroup().addTo(map),
+    ecdis_merged: L.layerGroup(),
     warning_zones: L.layerGroup().addTo(map),
     caution_zones: L.layerGroup().addTo(map),
+    aquaculture_zones: L.layerGroup().addTo(map),
     sep_zones: L.layerGroup().addTo(map),
     sep_lines: L.layerGroup().addTo(map),
     boundaries: L.layerGroup().addTo(map),
@@ -1707,11 +1809,16 @@
     "🌊 OpenSeaMap Marine Seamarks": openSeaMap,
     "🚢 National Outer Routes": layerGroups.national_outer,
     "⛴️ National Inner Routes": layerGroups.national_inner,
+    "🧭 Shandong Boundary Corridors (47)": layerGroups.shandong_corridors,
+    "💠 Shandong Recommended Tracks (23)": layerGroups.shandong_tracks,
+    "📐 Planned / Unpublished Routes (3)": layerGroups.shandong_planned,
+    "🧬 ECDIS Continuous Merged Chains (95)": layerGroups.ecdis_merged,
     "⚠️ No-Sail Warning Zones": layerGroups.warning_zones,
     "🔶 Coastal Caution Zones (38)": layerGroups.caution_zones,
-    "🟪 Separation Zones": layerGroups.sep_zones,
-    "🟣 Separation Lines": layerGroups.sep_lines,
-    "🟦 Boundary Lines": layerGroups.boundaries,
+    "🐟 Laizhou Aquaculture / Fish Fields (3)": layerGroups.aquaculture_zones,
+    "🟪 TSS Separation Zones": layerGroups.sep_zones,
+    "🟣 TSS Separation Lines": layerGroups.sep_lines,
+    "🟦 TSS Boundary Lines": layerGroups.boundaries,
     "🟧 Precautionary Areas": layerGroups.precautionary,
     "🟩 Junction Areas": layerGroups.junctions,
     "🧭 Traffic Flow Headings": layerGroups.flow_arrows
@@ -1748,8 +1855,13 @@
     let badgeClass = 'tag-tss';
     if (p.feature_type === 'national_outer_route') { badgeClass = 'tag-outer'; }
     else if (p.feature_type === 'national_inner_route') { badgeClass = 'tag-inner'; }
+    else if (p.feature_type === 'shandong_corridor_boundary') { badgeClass = 'tag-corridor'; }
+    else if (p.feature_type === 'shandong_recommended_track') { badgeClass = 'tag-track'; }
+    else if (p.feature_type === 'shandong_planned_route') { badgeClass = 'tag-planned'; }
+    else if (p.feature_type === 'ecdis_merged_boundary' || p.feature_type === 'ecdis_merged_track') { badgeClass = 'tag-ecdis'; }
     else if (p.feature_type === 'no_sail_warning_zone') { badgeClass = 'tag-warn'; }
     else if (p.feature_type === 'coastal_caution_zone') { badgeClass = 'tag-caution'; }
+    else if (p.feature_type === 'aquaculture_fishing_zone') { badgeClass = 'tag-aqua'; }
     else if (p.feature_type === 'tss_separation_zone') { badgeClass = 'tag-tss'; }
     else if (p.feature_type === 'tss_separation_line') { badgeClass = 'tag-tss'; }
     else if (p.feature_type === 'tss_boundary') { badgeClass = 'tag-tss'; }
@@ -1764,8 +1876,17 @@
       <div class="popup-meta-row"><span class="popup-meta-label">${isEn ? 'Name' : '名称'}:</span><span class="popup-meta-value">${schemeName || ''}</span></div>
     `;
 
+    if (p.ecdis_code) {
+      metaRows += `<div class="popup-meta-row"><span class="popup-meta-label">ECDIS Code:</span><span class="popup-meta-value">${p.ecdis_code}</span></div>`;
+    }
+    if (p.effective_date) {
+      metaRows += `<div class="popup-meta-row"><span class="popup-meta-label">${isEn ? 'Effective Date' : '生效日期'}:</span><span class="popup-meta-value" style="color:#b45309;">${p.effective_date}</span></div>`;
+    }
+    if (p.chart_depth) {
+      metaRows += `<div class="popup-meta-row"><span class="popup-meta-label">${isEn ? 'Chart Depth' : '海图水深'}:</span><span class="popup-meta-value">${p.chart_depth}</span></div>`;
+    }
     if (p.width_nm) {
-      metaRows += `<div class="popup-meta-row"><span class="popup-meta-label">${t.corridorWidth}:</span><span class="popup-meta-value">${p.width_nm} NM</span></div>`;
+      metaRows += `<div class="popup-meta-row"><span class="popup-meta-label">${t.corridorWidth}:</span><span class="popup-meta-value">${p.width_nm}</span></div>`;
     }
     if (p.radius_nm) {
       metaRows += `<div class="popup-meta-row"><span class="popup-meta-label">${t.radius}:</span><span class="popup-meta-value">${p.radius_nm} NM (${(p.radius_nm * 1.852).toFixed(2)} km)</span></div>`;
@@ -1783,6 +1904,20 @@
       alertHtml = `
         <div class="warning-alert-box" style="background:#fef3c7; border-color:#f59e0b; color:#92400e;">
           🔶 <strong>${isEn ? 'CAUTION: HIGH-RISK / DENSE FISHING TRAFFIC AREA' : '注意：商渔船交汇高风险警示区'}</strong>
+          <div style="font-weight: normal; margin-top: 3px;">${p.description || ''}</div>
+        </div>
+      `;
+    } else if (p.feature_type === 'aquaculture_fishing_zone') {
+      alertHtml = `
+        <div class="warning-alert-box" style="background:#ccfbf1; border-color:#0d9488; color:#115e59;">
+          🐟 <strong>${isEn ? 'AQUACULTURE / FISH FIELD — KEEP CLEAR' : '水产养殖区 / 渔场 — 注意避让'}</strong>
+          <div style="font-weight: normal; margin-top: 3px;">${p.description || ''}</div>
+        </div>
+      `;
+    } else if (p.shape_type === 'open_boundary' || p.status === 'planned_unpublished' || p.foreign_vessel_rule || (p.description && p.description.includes('WARNING'))) {
+      alertHtml = `
+        <div class="warning-alert-box" style="background:#eff6ff; border-color:#3b82f6; color:#1e3a8a;">
+          ℹ️ <strong>${isEn ? 'OPERATIONAL NOTICE' : '航行提示'}</strong>
           <div style="font-weight: normal; margin-top: 3px;">${p.description || ''}</div>
         </div>
       `;
@@ -1855,6 +1990,60 @@
           }
         });
         layer.addTo(layerGroups.national_inner);
+      } else if (fType === 'shandong_corridor_boundary') {
+        const isWarn = p.route_no === 35 || p.foreign_vessel_rule === 'PROHIBITED_WITHOUT_VTS';
+        layer = L.geoJSON(feat, {
+          style: {
+            color: isWarn ? '#0369a1' : '#0284c7',
+            weight: 2.2,
+            opacity: 0.88,
+            dashArray: '10, 4, 2, 4'
+          }
+        });
+        layer.addTo(layerGroups.shandong_corridors);
+      } else if (fType === 'shandong_recommended_track') {
+        const isWarn = p.foreign_vessel_rule === 'PROHIBITED_WITHOUT_VTS';
+        layer = L.geoJSON(feat, {
+          style: {
+            color: isWarn ? '#7c3aed' : '#4f46e5',
+            weight: 3.0,
+            opacity: 0.92,
+            dashArray: '12, 4'
+          }
+        });
+        layer.addTo(layerGroups.shandong_tracks);
+      } else if (fType === 'shandong_planned_route') {
+        layer = L.geoJSON(feat, {
+          style: {
+            color: '#64748b',
+            weight: 2.6,
+            opacity: 0.85,
+            dashArray: '3, 6'
+          }
+        });
+        layer.addTo(layerGroups.shandong_planned);
+      } else if (fType === 'ecdis_merged_boundary' || fType === 'ecdis_merged_track') {
+        layer = L.geoJSON(feat, {
+          style: {
+            color: fType === 'ecdis_merged_boundary' ? '#ec4899' : '#06b6d4',
+            weight: 3.2,
+            opacity: 0.92,
+            dashArray: fType === 'ecdis_merged_boundary' ? '8, 4, 2, 4' : null
+          }
+        });
+        layer.addTo(layerGroups.ecdis_merged);
+      } else if (fType === 'aquaculture_fishing_zone') {
+        layer = L.geoJSON(feat, {
+          style: {
+            color: p.stroke || '#0f766e',
+            weight: 2.4,
+            opacity: 0.95,
+            fillColor: p.fill || '#14b8a6',
+            fillOpacity: p.fill_opacity || 0.28,
+            dashArray: '3, 5'
+          }
+        });
+        layer.addTo(layerGroups.aquaculture_zones);
       } else if (fType === 'no_sail_warning_zone') {
         layer = L.geoJSON(feat, {
           style: {
@@ -1924,16 +2113,27 @@
         });
         layer.addTo(layerGroups.boundaries);
       } else if (fType === 'precautionary_area') {
-        layer = L.geoJSON(feat, {
-          style: {
-            color: '#d35400',
-            weight: 2.5,
-            opacity: 0.9,
-            fillColor: '#e67e22',
-            fillOpacity: 0.25,
-            dashArray: '6, 6'
-          }
-        });
+        if (p.shape_type === 'open_boundary' || (feat.geometry && feat.geometry.type === 'LineString')) {
+          layer = L.geoJSON(feat, {
+            style: {
+              color: '#d35400',
+              weight: 3.2,
+              opacity: 0.95,
+              dashArray: '8, 6'
+            }
+          });
+        } else {
+          layer = L.geoJSON(feat, {
+            style: {
+              color: '#d35400',
+              weight: 2.5,
+              opacity: 0.9,
+              fillColor: '#e67e22',
+              fillOpacity: 0.25,
+              dashArray: '6, 6'
+            }
+          });
+        }
         layer.addTo(layerGroups.precautionary);
       } else if (fType === 'precautionary_center') {
         layer = L.circleMarker([feat.geometry.coordinates[1], feat.geometry.coordinates[0]], {
@@ -2175,7 +2375,177 @@
       if (count > 0 || !searchQuery) listEl.appendChild(card);
     }
 
-    // D. LIAONING TSS SECTIONS (1 to 6)
+    // C3. LAIZHOU PORT AQUACULTURE / FISH FIELD ZONES CARD (3 Zones)
+    if ((filterSection === 'all' || filterSection === 'aquaculture_zones') && DATA.aquaculture_fishing_zones && DATA.aquaculture_fishing_zones.zones) {
+      const aquaZones = DATA.aquaculture_fishing_zones.zones;
+      const card = document.createElement('div');
+      card.className = 'section-card';
+      card.innerHTML = `
+        <div class="section-card-header" style="background: #f0fdfa; border-left: 4px solid var(--aqua-color);">
+          <div>
+            <div class="sec-title-main" style="color: #0f766e;">🐟 ${t.cardAquaTitle}</div>
+            <div class="sec-title-sub">${t.cardAquaSub}</div>
+          </div>
+          <span class="sec-badge-count" style="background: #0d9488; color: #fff;">${aquaZones.length}</span>
+        </div>
+        <div class="section-card-body"></div>
+      `;
+      const bodyEl = card.querySelector('.section-card-body');
+      let count = 0;
+      aquaZones.forEach(az => {
+        const q = searchQuery.toLowerCase();
+        const nameMatch = (az.name_en && az.name_en.toLowerCase().includes(q)) || (az.name_zh && az.name_zh.includes(searchQuery)) || 'laizhou aquaculture fish'.includes(q);
+        if (searchQuery && !nameMatch) return;
+        count++;
+        const itemEl = document.createElement('div');
+        itemEl.className = 'scheme-item';
+        itemEl.innerHTML = `
+          <div class="scheme-item-left">
+            <span class="scheme-tag tag-aqua">${t.schemeTagAqua}</span>
+            <span>${isEn ? az.name_en : az.name_zh}</span>
+          </div>
+          <span style="font-size: 0.68rem; color: #0f766e; font-weight: 700;">${az.points.length} pts</span>
+        `;
+        itemEl.addEventListener('click', () => {
+          highlightAquacultureZone(az);
+        });
+        bodyEl.appendChild(itemEl);
+      });
+      if (count > 0 || !searchQuery) listEl.appendChild(card);
+    }
+
+    // C4. SHANDONG & CROSS-PROVINCE RECOMMENDED ROUTES (73 Routes)
+    if ((filterSection === 'all' || filterSection === 'shandong_all' || filterSection.startsWith('shandong_3.')) && DATA.shandong_recommended_routes && DATA.shandong_recommended_routes.routes) {
+      const sRoutes = DATA.shandong_recommended_routes.routes;
+      const subRegions = DATA.shandong_recommended_routes.sub_regions || [];
+      const targetSub = filterSection.startsWith('shandong_3.') ? filterSection.replace('shandong_', '') : null;
+
+      const card = document.createElement('div');
+      card.className = 'section-card';
+      const filteredSubRegions = targetSub ? subRegions.filter(sr => sr.code === targetSub) : subRegions;
+      const filteredRoutes = targetSub ? sRoutes.filter(r => r.sub_region === targetSub) : sRoutes;
+
+      card.innerHTML = `
+        <div class="section-card-header" style="background: #eef2ff; border-left: 4px solid var(--shandong-track-color);">
+          <div>
+            <div class="sec-title-main" style="color: #3730a3;">🧭 ${t.cardShandongTitle}</div>
+            <div class="sec-title-sub">${t.cardShandongSub}</div>
+          </div>
+          <span class="sec-badge-count" style="background: #4f46e5; color: #fff;">${filteredRoutes.length}</span>
+        </div>
+        <div class="section-card-body"></div>
+      `;
+      const bodyEl = card.querySelector('.section-card-body');
+
+      // Critical Brief & 10 General Rules collapsible banner
+      if (!searchQuery && (filterSection === 'shandong_all' || filterSection === 'all')) {
+        const rulesEl = document.createElement('details');
+        rulesEl.className = 'rules-banner';
+        rulesEl.innerHTML = `
+          <summary>📋 ${isEn ? 'Critical Warnings (7) & General Rules (10 Points)' : '重要航行警告 (7条) 与一般规定 (10条)'}</summary>
+          <div style="margin-top:6px; line-height:1.45;">
+            <strong style="color:#b91c1c;">Critical Warnings:</strong>
+            <ul style="padding-left:15px; margin:4px 0 8px 0;">
+              ${(DATA.shandong_recommended_routes.critical_warnings || []).map(w => `<li>${w}</li>`).join('')}
+            </ul>
+            <strong style="color:#0f172a;">General Rules (Part 4):</strong>
+            <ul style="padding-left:15px; margin:4px 0 0 0;">
+              ${(DATA.shandong_recommended_routes.general_rules || []).map(g => `<li>${g}</li>`).join('')}
+            </ul>
+          </div>
+        `;
+        bodyEl.appendChild(rulesEl);
+      }
+
+      let totalMatched = 0;
+      filteredSubRegions.forEach(sr => {
+        const regionRoutes = filteredRoutes.filter(r => r.sub_region === sr.code);
+        const matchingInRegion = regionRoutes.filter(r => {
+          if (!searchQuery) return true;
+          const q = searchQuery.toLowerCase();
+          return (r.name_en && r.name_en.toLowerCase().includes(q)) ||
+            (r.ecdis_code && r.ecdis_code.toLowerCase().includes(q)) ||
+            String(r.no).padStart(2, '0').includes(q) ||
+            (r.sub_region_name && r.sub_region_name.toLowerCase().includes(q));
+        });
+        if (matchingInRegion.length === 0) return;
+
+        const subHdr = document.createElement('div');
+        subHdr.style.cssText = 'font-size:0.68rem; font-weight:700; color:#475569; background:#f1f5f9; padding:4px 6px; border-radius:4px; margin-top:4px;';
+        subHdr.innerText = `${sr.code} ${sr.name_en} (${matchingInRegion.length})`;
+        bodyEl.appendChild(subHdr);
+
+        matchingInRegion.forEach(r => {
+          totalMatched++;
+          const itemEl = document.createElement('div');
+          itemEl.className = 'scheme-item';
+          const tagCls = r.status === 'planned_unpublished' ? 'tag-planned' : (r.geometry_mode === 'centerline' ? 'tag-track' : 'tag-corridor');
+          const tagLbl = r.status === 'planned_unpublished' ? t.schemeTagPlanned : r.ecdis_code;
+
+          let pillHtml = '';
+          if (r.no === 35) pillHtml = '<span class="mini-pill mini-pill-warn">NETS</span>';
+          else if (r.foreign_vessel_rule === 'ALLOWED') pillHtml = '<span class="mini-pill mini-pill-ok">FOREIGN OK</span>';
+          else if (r.foreign_vessel_rule === 'PROHIBITED_WITHOUT_VTS') pillHtml = '<span class="mini-pill mini-pill-warn">VTS REQ</span>';
+          else if (r.status === 'planned_unpublished') pillHtml = '<span class="mini-pill mini-pill-plan">PLAN</span>';
+
+          itemEl.innerHTML = `
+            <div class="scheme-item-left">
+              <span class="scheme-tag ${tagCls}">[${String(r.no).padStart(2, '0')}] ${tagLbl}</span>
+              <span style="overflow:hidden; text-overflow:ellipsis;">${r.name_en}</span>
+              ${pillHtml}
+            </div>
+            <span style="font-size: 0.65rem; color: #475569; font-weight: 600; flex-shrink:0; margin-left:4px;">${r.width_nm || (r.geometry_mode === 'centerline' ? 'Track' : 'Corridor')}</span>
+          `;
+          itemEl.addEventListener('click', () => {
+            highlightShandongRoute(r);
+          });
+          bodyEl.appendChild(itemEl);
+        });
+      });
+      if (totalMatched > 0 || !searchQuery) listEl.appendChild(card);
+    }
+
+    // C5. ECDIS CONTINUOUS MERGED LINES (78 BC + 17 TC)
+    if ((filterSection === 'ecdis_merged' || (searchQuery && (searchQuery.toLowerCase().includes('bc-') || searchQuery.toLowerCase().includes('tc-') || searchQuery.toLowerCase().includes('ecdis')))) && DATA.shandong_recommended_routes && DATA.shandong_recommended_routes.ecdis_merged_lines) {
+      const em = DATA.shandong_recommended_routes.ecdis_merged_lines;
+      const allChains = [...(em.boundary_chains || []), ...(em.track_chains || [])];
+      const card = document.createElement('div');
+      card.className = 'section-card';
+      card.innerHTML = `
+        <div class="section-card-header" style="background: #fdf2f8; border-left: 4px solid var(--ecdis-color);">
+          <div>
+            <div class="sec-title-main" style="color: #9d174d;">📐 ${t.cardEcdisTitle}</div>
+            <div class="sec-title-sub">${t.cardEcdisSub}</div>
+          </div>
+          <span class="sec-badge-count" style="background: #db2777; color: #fff;">${allChains.length}</span>
+        </div>
+        <div class="section-card-body"></div>
+      `;
+      const bodyEl = card.querySelector('.section-card-body');
+      let count = 0;
+      allChains.forEach(ch => {
+        const q = searchQuery.toLowerCase();
+        const match = !searchQuery || ch.id.toLowerCase().includes(q) || ch.chain_expr.toLowerCase().includes(q) || ch.includes.some(inc => inc.toLowerCase().includes(q));
+        if (!match) return;
+        count++;
+        const itemEl = document.createElement('div');
+        itemEl.className = 'scheme-item';
+        itemEl.innerHTML = `
+          <div class="scheme-item-left">
+            <span class="scheme-tag tag-ecdis">${ch.id}</span>
+            <span style="overflow:hidden; text-overflow:ellipsis;">${ch.chain_expr}</span>
+          </div>
+          <span style="font-size: 0.65rem; color: #9d174d; font-weight: 700; flex-shrink:0;">${ch.merge_type} · ${ch.wp_count} WPs</span>
+        `;
+        itemEl.addEventListener('click', () => {
+          highlightEcdisChain(ch);
+        });
+        bodyEl.appendChild(itemEl);
+      });
+      if (count > 0 || !searchQuery) listEl.appendChild(card);
+    }
+
+    // D. LIAONING & BOHAI STRAIT TSS SECTIONS (1 to 7)
     if (DATA.sections) {
       DATA.sections.forEach(sec => {
         if (filterSection !== 'all' && sec.id.toString() !== filterSection) return;
@@ -2309,6 +2679,20 @@
       noticeBlock = `
         <div class="warning-alert-box" style="background:#fef3c7; border-color:#f59e0b; color:#92400e;">
           🔶 <strong>${isEn ? 'COASTAL CAUTION / HIGH-RISK AREA' : '沿海防碰撞高风险警示区'}</strong><br>
+          <span style="font-weight: normal;">${p.description || ''}</span>
+        </div>
+      `;
+    } else if (p.feature_type === 'aquaculture_fishing_zone') {
+      noticeBlock = `
+        <div class="warning-alert-box" style="background:#ccfbf1; border-color:#0d9488; color:#115e59;">
+          🐟 <strong>${isEn ? 'AQUACULTURE / FISH FIELD — KEEP CLEAR' : '水产养殖区 / 渔场 — 注意避让'}</strong><br>
+          <span style="font-weight: normal;">${p.description || ''}</span>
+        </div>
+      `;
+    } else if (p.shape_type === 'open_boundary' || p.status === 'planned_unpublished' || p.foreign_vessel_rule || (p.description && p.description.includes('WARNING'))) {
+      noticeBlock = `
+        <div class="warning-alert-box" style="background:#eff6ff; border-color:#3b82f6; color:#1e3a8a;">
+          ℹ️ <strong>${isEn ? 'OPERATIONAL NOTICE / RESTRICTION' : '航行提示 / 限制'}</strong><br>
           <span style="font-weight: normal;">${p.description || ''}</span>
         </div>
       `;
@@ -2522,6 +2906,196 @@
     if (typeof autoCloseMobileDrawer === 'function') autoCloseMobileDrawer();
   }
 
+  function highlightAquacultureZone(az) {
+    const isEn = (currentLang === 'en');
+    const t = i18n[currentLang];
+    const detailTitle = document.getElementById('detail-title');
+    const detailContent = document.getElementById('detail-content');
+    const btnCopy = document.getElementById('btn-copy-coords');
+
+    const azName = isEn ? az.name_en : az.name_zh;
+    detailTitle.innerText = azName;
+    btnCopy.style.display = 'inline-block';
+
+    const pts = az.points || [];
+    const ptsRows = pts.map(p => `
+      <tr>
+        <td>${p.name}</td>
+        <td>${p.coordinates[0].toFixed(5)}°</td>
+        <td>${p.coordinates[1].toFixed(5)}°</td>
+        <td>${p.dms}</td>
+      </tr>
+    `).join('');
+
+    detailContent.innerHTML = `
+      <div style="margin-bottom: 6px;">
+        <strong style="color: #0f766e;">🐟 ${azName}</strong>
+      </div>
+      <div class="warning-alert-box" style="background:#ccfbf1; border-color:#0d9488; color:#115e59;">
+        🐟 <strong>${isEn ? 'MARINE AQUACULTURE / FISH FIELD CAUTION' : '水产养殖区 / 渔场警示'}</strong><br>
+        <span style="font-weight: normal;">${az.description}</span>
+      </div>
+      <p style="font-size:0.70rem; color:#475569; margin-bottom:6px;"><strong>Ref:</strong> ${az.source_notice}</p>
+      <div style="margin-top: 8px;">
+        <strong style="font-size: 0.70rem; color: #475569;">${t.coordsSequence} (${pts.length}):</strong>
+        <table class="detail-table coords-table">
+          <tr><th>Point</th><th>Lng (E)</th><th>Lat (N)</th><th>DMS</th></tr>
+          ${ptsRows}
+        </table>
+      </div>
+    `;
+
+    btnCopy.onclick = () => {
+      const text = pts.map(p => `${p.name}: ${p.dms} (${p.coordinates[1].toFixed(6)}, ${p.coordinates[0].toFixed(6)})`).join('\n');
+      navigator.clipboard.writeText(text).then(() => {
+        btnCopy.innerText = t.copied;
+        setTimeout(() => { btnCopy.innerText = t.copyCoords; }, 2000);
+      });
+    };
+
+    if (az.coordinates && az.coordinates.length > 0) {
+      const latlngs = az.coordinates.map(c => [c[1], c[0]]);
+      map.fitBounds(L.latLngBounds(latlngs), { padding: [80, 80], maxZoom: 12 });
+    }
+    if (typeof autoCloseMobileDrawer === 'function') autoCloseMobileDrawer();
+  }
+
+  function highlightShandongRoute(r) {
+    const t = i18n[currentLang];
+    const detailTitle = document.getElementById('detail-title');
+    const detailContent = document.getElementById('detail-content');
+    const btnCopy = document.getElementById('btn-copy-coords');
+
+    detailTitle.innerText = `[${String(r.no).padStart(2, '0')}] ${r.name_en}`;
+    btnCopy.style.display = 'inline-block';
+
+    let warnHtml = '';
+    if (r.warnings && r.warnings.length > 0) {
+      warnHtml = `<div class="warning-alert-box" style="background:#fef2f2; border-color:#ef4444; color:#991b1b;">⚠️ <strong>${r.warnings.join(' | ')}</strong></div>`;
+    }
+    let noteHtml = '';
+    if (r.notes && r.notes.length > 0) {
+      noteHtml = `<div class="warning-alert-box" style="background:#eff6ff; border-color:#3b82f6; color:#1e3a8a;">ℹ️ ${r.notes.join(' | ')}</div>`;
+    }
+
+    let ptsTableHtml = '';
+    let copyLines = [];
+    const allLatLngs = [];
+
+    if (r.geometry_mode === 'corridor_boundaries') {
+      const leftRows = (r.left_boundary || []).map(p => {
+        allLatLngs.push([p.lat, p.lng]);
+        copyLines.push(`L1 ${p.name}: ${p.dms} (${p.lat.toFixed(6)}, ${p.lng.toFixed(6)})`);
+        return `<tr><td>L1 ${p.name}</td><td>${p.lng.toFixed(5)}°</td><td>${p.lat.toFixed(5)}°</td><td>${p.dms}</td></tr>`;
+      }).join('');
+      const rightRows = (r.right_boundary || []).map(p => {
+        allLatLngs.push([p.lat, p.lng]);
+        copyLines.push(`L2 ${p.name}: ${p.dms} (${p.lat.toFixed(6)}, ${p.lng.toFixed(6)})`);
+        return `<tr><td>L2 ${p.name}</td><td>${p.lng.toFixed(5)}°</td><td>${p.lat.toFixed(5)}°</td><td>${p.dms}</td></tr>`;
+      }).join('');
+
+      ptsTableHtml = `
+        <strong style="font-size: 0.70rem; color: #475569;">${r.boundary_labels} (${r.ecdis_code}):</strong>
+        <table class="detail-table coords-table">
+          <tr><th>Side/WP</th><th>Lng (E)</th><th>Lat (N)</th><th>DMS</th></tr>
+          ${leftRows}${rightRows}
+        </table>
+      `;
+    } else {
+      const rows = (r.waypoints || []).map(w => {
+        allLatLngs.push([w.lat, w.lng]);
+        copyLines.push(`${w.name}: ${w.dms} (${w.lat.toFixed(6)}, ${w.lng.toFixed(6)})`);
+        return `<tr><td>${w.name}</td><td>${w.lng.toFixed(5)}°</td><td>${w.lat.toFixed(5)}°</td><td>${w.course || '-'}</td><td>${w.dist || '-'}</td></tr>`;
+      }).join('');
+      ptsTableHtml = `
+        <strong style="font-size: 0.70rem; color: #475569;">Centerline Waypoints (${r.ecdis_code}):</strong>
+        <table class="detail-table coords-table">
+          <tr><th>WP</th><th>Lng (E)</th><th>Lat (N)</th><th>Course</th><th>Dist</th></tr>
+          ${rows}
+        </table>
+      `;
+    }
+
+    detailContent.innerHTML = `
+      <div style="margin-bottom: 6px;">
+        <strong>[${String(r.no).padStart(2, '0')}] ${r.name_en}</strong>
+        <p style="font-size: 0.68rem; color: #4f46e5;">${r.sub_region} ${r.sub_region_name} | Ref: ${r.ref_notice}</p>
+      </div>
+      ${warnHtml}${noteHtml}
+      <table class="detail-table">
+        <tr><th>ECDIS ID</th><td>${r.ecdis_code} (${r.geometry_mode === 'centerline' ? 'Centerline Track' : r.boundary_labels})</td></tr>
+        ${r.width_nm ? `<tr><th>Width</th><td>${r.width_nm}</td></tr>` : ''}
+        ${r.chart_depth ? `<tr><th>Chart Depth</th><td>${r.chart_depth}</td></tr>` : ''}
+        <tr><th>Status</th><td>${r.status === 'planned_unpublished' ? 'PLANNED (Unpublished)' : 'Published / Active'}</td></tr>
+      </table>
+      ${r.segments_meta && r.segments_meta.length > 0 ? `<div style="margin-top:6px; font-size:0.68rem; color:#475569;"><strong>Legs:</strong> ${r.segments_meta.join(' • ')}</div>` : ''}
+      <div style="margin-top: 8px;">${ptsTableHtml}</div>
+    `;
+
+    btnCopy.onclick = () => {
+      navigator.clipboard.writeText(copyLines.join('\n')).then(() => {
+        btnCopy.innerText = t.copied;
+        setTimeout(() => { btnCopy.innerText = t.copyCoords; }, 2000);
+      });
+    };
+
+    if (allLatLngs.length > 0) {
+      map.fitBounds(L.latLngBounds(allLatLngs), { padding: [60, 60], maxZoom: 12 });
+    }
+    if (typeof autoCloseMobileDrawer === 'function') autoCloseMobileDrawer();
+  }
+
+  function highlightEcdisChain(ch) {
+    const t = i18n[currentLang];
+    const detailTitle = document.getElementById('detail-title');
+    const detailContent = document.getElementById('detail-content');
+    const btnCopy = document.getElementById('btn-copy-coords');
+
+    const ecdisChip = document.querySelector('.layer-chip[data-type="ecdis_merged"]');
+    if (ecdisChip && !ecdisChip.classList.contains('active')) {
+      ecdisChip.classList.add('active');
+      map.addLayer(layerGroups.ecdis_merged);
+    }
+
+    detailTitle.innerText = `[${ch.id}] ${ch.chain_expr}`;
+    btnCopy.style.display = 'inline-block';
+
+    const rows = ch.waypoints.map(w => `
+      <tr>
+        <td>${w.name}</td>
+        <td>${w.lng.toFixed(5)}°</td>
+        <td>${w.lat.toFixed(5)}°</td>
+        <td>${w.dms}</td>
+      </tr>
+    `).join('');
+
+    detailContent.innerHTML = `
+      <div style="margin-bottom:6px;">
+        <strong style="color:#9d174d;">📐 [${ch.id}] ${ch.merge_type} (${ch.wp_count} WPs)</strong>
+        <p style="font-size:0.70rem; color:#475569;">${ch.chain_expr}</p>
+      </div>
+      <div style="font-size:0.68rem; color:#334155; background:#fdf2f8; padding:6px 8px; border-radius:4px; margin-bottom:6px;">
+        ${ch.includes.map(inc => `<div>• ${inc}</div>`).join('')}
+      </div>
+      <table class="detail-table coords-table">
+        <tr><th>WP</th><th>Lng (E)</th><th>Lat (N)</th><th>DMS</th></tr>
+        ${rows}
+      </table>
+    `;
+
+    btnCopy.onclick = () => {
+      const text = ch.waypoints.map(w => `${w.name}: ${w.dms} (${w.lat.toFixed(6)}, ${w.lng.toFixed(6)})`).join('\n');
+      navigator.clipboard.writeText(text).then(() => {
+        btnCopy.innerText = t.copied;
+        setTimeout(() => { btnCopy.innerText = t.copyCoords; }, 2000);
+      });
+    };
+
+    const latlngs = ch.waypoints.map(w => [w.lat, w.lng]);
+    if (latlngs.length > 0) map.fitBounds(L.latLngBounds(latlngs), { padding: [60, 60], maxZoom: 12 });
+    if (typeof autoCloseMobileDrawer === 'function') autoCloseMobileDrawer();
+  }
+
   function highlightTss(sec, tss) {
     const isEn = (currentLang === 'en');
     const t = i18n[currentLang];
@@ -2556,14 +3130,38 @@
       </div>
     ` : '';
 
+    const erratumHtml = tss.erratum_note ? `
+      <div class="warning-alert-box" style="margin-top:6px;">
+        ⚠️ <strong>PDF ERRATUM:</strong> ${tss.erratum_note}
+      </div>
+    ` : '';
+
+    const effHtml = (tss.effective_date || sec.effective_date) ? `
+      <div style="font-size:0.68rem; color:#b45309; font-weight:700; margin-top:3px;">
+        📅 Effective Date: ${tss.effective_date || sec.effective_date} (${sec.announcement || 'China MSA'})
+      </div>
+    ` : '';
+
+    const flowsHtml = (sec.recommended_flows && sec.recommended_flows.length > 0) ? `
+      <div style="margin-top:8px;">
+        <strong style="font-size:0.70rem; color:#475569;">Recommended Traffic Flows (True):</strong>
+        <ul style="padding-left:16px; margin-top:4px; font-size:0.68rem; color:#334155;">
+          ${sec.recommended_flows.map(f => `<li>${f}</li>`).join('')}
+        </ul>
+      </div>
+    ` : '';
+
     detailContent.innerHTML = `
       <div style="margin-bottom: 6px;">
         <strong>${secName}</strong>
+        ${effHtml}
       </div>
+      ${erratumHtml}
       <div>
         <strong style="font-size: 0.70rem; color: #475569;">${t.trafficLanesTitle} (${tss.traffic_lanes.length}):</strong>
         ${lanesHtml}
       </div>
+      ${flowsHtml}
       ${rulesHtml}
     `;
 
@@ -2643,10 +3241,28 @@
     document.getElementById('btn-reset-view').innerText = t.fitAll;
     document.getElementById('btn-copy-coords').innerText = t.copyCoords;
 
-    // Update chips text
-    const chipKeys = ['natOuter', 'natInner', 'warnZones', 'cautionZones', 'sepZones', 'sepLines', 'boundaries', 'precAreas', 'junctions', 'flowHeadings'];
-    document.querySelectorAll('.layer-chip .chip-text').forEach((el, idx) => {
-      if (chipKeys[idx]) el.innerText = t[chipKeys[idx]];
+    // Update chips text by data-type
+    const chipMap = {
+      national_outer: 'natOuter',
+      national_inner: 'natInner',
+      shandong_corridors: 'shandongCorridors',
+      shandong_tracks: 'shandongTracks',
+      shandong_planned: 'shandongPlanned',
+      ecdis_merged: 'ecdisMerged',
+      warning_zones: 'warnZones',
+      caution_zones: 'cautionZones',
+      aquaculture_zones: 'aquaZones',
+      sep_zones: 'sepZones',
+      sep_lines: 'sepLines',
+      boundaries: 'boundaries',
+      precautionary: 'precAreas',
+      junctions: 'junctions',
+      flow_arrows: 'flowHeadings'
+    };
+    document.querySelectorAll('.layer-chip').forEach(chip => {
+      const key = chipMap[chip.getAttribute('data-type')];
+      const txtEl = chip.querySelector('.chip-text');
+      if (key && txtEl && t[key]) txtEl.innerText = t[key];
     });
 
     renderAllFeatures();
@@ -2747,6 +3363,37 @@
         DATA.coastal_caution_zones.zones.forEach(z => z.coordinates.forEach(c => pts.push([c[1], c[0]])));
       }
       if (pts.length > 0) map.fitBounds(L.latLngBounds(pts), { padding: [40, 40] });
+    } else if (sectionSelect.value === 'aquaculture_zones') {
+      const pts = [];
+      if (DATA.aquaculture_fishing_zones && DATA.aquaculture_fishing_zones.zones) {
+        DATA.aquaculture_fishing_zones.zones.forEach(z => z.coordinates.forEach(c => pts.push([c[1], c[0]])));
+      }
+      if (pts.length > 0) map.fitBounds(L.latLngBounds(pts), { padding: [60, 60] });
+    } else if (sectionSelect.value === 'shandong_all' || sectionSelect.value.startsWith('shandong_3.')) {
+      const pts = [];
+      const targetSub = sectionSelect.value.startsWith('shandong_3.') ? sectionSelect.value.replace('shandong_', '') : null;
+      if (DATA.shandong_recommended_routes && DATA.shandong_recommended_routes.routes) {
+        DATA.shandong_recommended_routes.routes
+          .filter(r => !targetSub || r.sub_region === targetSub)
+          .forEach(r => {
+            (r.left_boundary || []).forEach(p => pts.push([p.lat, p.lng]));
+            (r.right_boundary || []).forEach(p => pts.push([p.lat, p.lng]));
+            (r.waypoints || []).forEach(w => pts.push([w.lat, w.lng]));
+          });
+      }
+      if (pts.length > 0) map.fitBounds(L.latLngBounds(pts), { padding: [50, 50] });
+    } else if (sectionSelect.value === 'ecdis_merged') {
+      const ecdisChip = document.querySelector('.layer-chip[data-type="ecdis_merged"]');
+      if (ecdisChip && !ecdisChip.classList.contains('active')) {
+        ecdisChip.classList.add('active');
+        map.addLayer(layerGroups.ecdis_merged);
+      }
+      const pts = [];
+      if (DATA.shandong_recommended_routes && DATA.shandong_recommended_routes.ecdis_merged_lines) {
+        const em = DATA.shandong_recommended_routes.ecdis_merged_lines;
+        [...(em.boundary_chains || []), ...(em.track_chains || [])].forEach(c => c.waypoints.forEach(w => pts.push([w.lat, w.lng])));
+      }
+      if (pts.length > 0) map.fitBounds(L.latLngBounds(pts), { padding: [50, 50] });
     } else {
       const sec = DATA.sections.find(s => s.id.toString() === sectionSelect.value);
       if (sec) {
@@ -3390,6 +4037,18 @@
         reader.readAsText(file);
       }
     });
+  }
+
+  // Dynamic stats bar sync from ROUTING_DATA
+  if (DATA && DATA.metadata) {
+    const m = DATA.metadata;
+    const setVal = (id, val) => { const el = document.getElementById(id); if (el && val !== undefined) el.innerText = val; };
+    setVal('stat-sec', m.total_sections);
+    setVal('stat-tss', m.total_traffic_separation_schemes);
+    setVal('stat-routes', (m.total_national_routes || 0) + (m.total_shandong_routes || 0));
+    setVal('stat-prec', m.total_precautionary_areas);
+    setVal('stat-warn', m.total_warning_zones);
+    setVal('stat-caution', (m.total_caution_zones || 0) + (m.total_aquaculture_zones || 0));
   }
 
   updateLanguage('en');

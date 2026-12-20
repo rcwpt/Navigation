@@ -125,8 +125,10 @@
 
     const warnZones = (routingData.navigation_warning_zones && routingData.navigation_warning_zones.zones) || [];
     const cautionZones = (routingData.coastal_caution_zones && routingData.coastal_caution_zones.zones) || [];
+    const aquaZones = (routingData.aquaculture_fishing_zones && routingData.aquaculture_fishing_zones.zones) || [];
     const outerRoutes = (routingData.national_coastal_public_routes && routingData.national_coastal_public_routes.outer_public_routes) || [];
     const innerRoutes = (routingData.national_coastal_public_routes && routingData.national_coastal_public_routes.inner_public_routes) || [];
+    const shandongRoutes = (routingData.shandong_recommended_routes && routingData.shandong_recommended_routes.routes) || [];
     const allPublicRoutes = [...outerRoutes, ...innerRoutes];
     const sections = routingData.sections || [];
 
@@ -150,6 +152,22 @@
         }
       });
 
+      // Check Aquaculture / Fish Field Zones (Laizhou Port)
+      aquaZones.forEach(az => {
+        if (az.coordinates && pointInPolygon(pt, az.coordinates)) {
+          hasCautionZoneTransit = true;
+          violations.push({
+            severity: 'CAUTION',
+            title_en: `${w.name || 'WP' + (idx+1)} inside ${az.name_en}`,
+            title_zh: `${w.name || 'WP' + (idx+1)} 位于 ${az.name_zh} 内`,
+            desc_en: `Marine Aquaculture / Fish Field Area (Lu Hang Jing 374/23). Navigate with caution and keep clear.`,
+            desc_zh: `莱州港北部水产养殖区/渔场，请谨慎驾驶并远离避让。`,
+            wptIndex: idx,
+            zoneId: az.id
+          });
+        }
+      });
+
       // Check Precautionary Areas
       sections.forEach(sec => {
         (sec.precautionary_areas || []).forEach(pa => {
@@ -166,7 +184,25 @@
                 wptIndex: idx
               });
             }
-          } else if (pa.coordinates && pa.coordinates.length >= 3) {
+          } else if (pa.shape_type === 'open_boundary' && pa.coordinates && pa.coordinates.length >= 2) {
+            let minD = Infinity;
+            for (let k = 0; k < pa.coordinates.length - 1; k++) {
+              const a = pa.coordinates[k], b = pa.coordinates[k + 1];
+              const d = pointToSegmentDistanceNM(w.lat, w.lon, a[1], a[0], b[1], b[0]);
+              if (d < minD) minD = d;
+            }
+            if (minD <= 3.0) {
+              hasPrecautionaryTransit = true;
+              violations.push({
+                severity: 'ADVISORY',
+                title_en: `${w.name || 'WP' + (idx+1)} near ${pa.name_en}`,
+                title_zh: `${w.name || 'WP' + (idx+1)} 临近 ${pa.name_zh}`,
+                desc_en: `Near Bohai Strait Eastern Waters Precautionary Area (Eff. 2027-02-01). Follow recommended traffic flows and Weihai VTS reporting.`,
+                desc_zh: `临近渤海海峡东部水域警戒区（2027-02-01生效），请按推荐交通流向航行并向威海VTS报告。`,
+                wptIndex: idx
+              });
+            }
+          } else if (pa.shape_type !== 'open_boundary' && pa.coordinates && pa.coordinates.length >= 3) {
             if (pointInPolygon(pt, pa.coordinates)) {
               hasPrecautionaryTransit = true;
               violations.push({
@@ -242,6 +278,28 @@
         });
       });
 
+      // Check Aquaculture / Fish Field Zones intersection
+      aquaZones.forEach(az => {
+        if (az.coordinates && az.coordinates.length >= 3 && legIntersectsPolygon(p1, p2, az.coordinates)) {
+          hasCautionZoneTransit = true;
+          transitedCautionZones.add(az.id);
+          if (legSeverity !== 'CRITICAL') {
+            legSeverity = 'CAUTION';
+            legNotice_en = `Crosses Fish Field / Aquaculture Area: ${az.name_en}`;
+            legNotice_zh = `穿越水产养殖区/渔场: ${az.name_zh}`;
+          }
+          violations.push({
+            severity: 'CAUTION',
+            title_en: `Leg ${i+1} (${w1.name} → ${w2.name}) crosses ${az.name_en}`,
+            title_zh: `航段 ${i+1} (${w1.name} → ${w2.name}) 穿越 ${az.name_zh}`,
+            desc_en: `Lu Hang Jing 374/23: Marine aquaculture / fish field area off Laizhou Port. Keep clear and navigate with caution.`,
+            desc_zh: `鲁航警374/23：莱州港北部水产养殖区/渔场，请远离避让。`,
+            legIndex: i,
+            zoneId: az.id
+          });
+        }
+      });
+
       // Check 38 Coastal Caution Zones intersection (polygon or circle)
       const legCautionNames = [];
       cautionZones.forEach(cz => {
@@ -295,6 +353,48 @@
           }
         }
       });
+
+      // Also check Shandong & Cross-Province Recommended Routes if closer
+      let bestShandongRoute = null;
+      let minDistShandong = Infinity;
+      shandongRoutes.forEach(sr => {
+        const chains = sr.geometry_mode === 'centerline'
+          ? [sr.waypoints || []]
+          : [sr.left_boundary || [], sr.right_boundary || []];
+        chains.forEach(ch => {
+          for (let j = 0; j < ch.length - 1; j++) {
+            const a = ch[j].coordinates;
+            const b = ch[j + 1].coordinates;
+            const d = pointToSegmentDistanceNM(midLat, midLon, a[1], a[0], b[1], b[0]);
+            if (d < minDistShandong) {
+              minDistShandong = d;
+              bestShandongRoute = sr;
+            }
+          }
+        });
+      });
+
+      if (bestShandongRoute && minDistShandong < 2.0) {
+        if (bestShandongRoute.no === 35) {
+          violations.push({
+            severity: 'ADVISORY',
+            title_en: `Leg ${i+1} near Route #35 (Rizhao-Lianyungang Outside Lanshan) — Fixed Fishing Nets`,
+            title_zh: `航段 ${i+1} 临近 35 号航路 (日照—连云港) — 南部有定置渔网`,
+            desc_en: `WARNING: Due to fixed fishing nets in the southern section, southbound vessels bound for Lianyungang may NOT currently use Route #35.`,
+            desc_zh: `警告：该航路南段存在定置渔网，目前禁止南下前往连云港的船舶使用。`,
+            legIndex: i
+          });
+        } else if (bestShandongRoute.no === 54 || bestShandongRoute.no === 17) {
+          violations.push({
+            severity: 'ADVISORY',
+            title_en: `Leg ${i+1} near ${bestShandongRoute.name_en} — Foreign-Flagged Vessel VTS Restriction`,
+            title_zh: `航段 ${i+1} 临近 ${bestShandongRoute.name_en} — 外籍船舶须经VTS批准`,
+            desc_en: `Qingdao VTS Rule Art. 17: Foreign-flagged and HK/Macao/Taiwan vessels are prohibited from Route No. 4 & Lingshan Channel without prior VTS approval (use Route No. 2 or 3).`,
+            desc_zh: `青岛VTS规定：未经批准，外籍及港澳台船舶禁止进入青岛4号航路及灵山水道（仅可使用2号、3号航路）。`,
+            legIndex: i
+          });
+        }
+      }
 
       if (bestMatchedRoute && minDistanceToPublic <= 25.0) {
         // Calculate alignment angle difference
